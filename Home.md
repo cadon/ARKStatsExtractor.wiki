@@ -1,5 +1,3 @@
-# Welcome to the ARK Smart Breeding wiki!
-
 # Howto Extract the stats used for breeding
 
 1. Open the invenvtory of the creature to see the current stat-values (a screenshot may make things easier)
