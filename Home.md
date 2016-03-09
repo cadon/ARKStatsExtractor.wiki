@@ -4,6 +4,8 @@
 2. Open ARK Smart Breeding and go to the "Extractor"-tab.
 3. Choose the correct species in the dropdown and enter the level and the stat-values
 4. Click "Extract Level Distribution"
+5. Now you can see the wild- and domesticated levelups of the different stats. If stats or controls are yellow or red, see below.
+6. Store your creature in the library to compare it to others and see which one is the best for your next breeding session.
 
 ## What to do if a stat is yellow?
 
