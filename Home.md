@@ -37,3 +37,21 @@ This means the possible combinations violate restrictions indicated by the red c
 * wrong determination of the tamed/wild-status => set the status of the creature manually
 * you're on an unofficial server with different multipliers. Ask your admin to give you the numbers and adjust the ones in the file multipliers.txt
 * if all of the above does not help the tool may have a bug => Upload a screenshot of the inventory where you can see the total-level and stat-values with the species-name and if you're playing on an official or unofficial server and send me the link. Either here on github in the [Issue-section](https://github.com/cadon/ARKStatsExtractor/issues) or on [reddit](https://www.reddit.com/user/cadbig).
+
+# Library
+## Columns in Library
+* Name: Name of the creature
+* Owner: Owner of the creature
+* G: Gender
+* HP: Wild levels in Health
+* St: Wild levels in Stamina
+* Ox: Wild levels in Oxygen
+* Fo: Wild levels in Food
+* We: Wild levels in Weight
+* Dm: Wild levels in Melee Damage
+* Sp: Wild levels in Movement Speed
+* To: Wild levels in Torpor (add 1 to have the total number of levels when tamed / hatched)
+* Top: Number of (currently enabled) Top-stats
+* Tp%: Topness of the creature in percentage: the quotient of the creature's levels compared to the top-levels of all
+* Gen: Number of generations to the oldest non-bred ancestor
+* LW: Level the creature was found in the wild
