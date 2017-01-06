@@ -34,6 +34,7 @@ This means the possible combinations violate restrictions indicated by the red c
 * the taming-efficiency-range is too narrow => enlarge the range
 * the total levels are incorrect => double-check the levels
 * torpor-bug => check if it works if you check "Since Taming no Server-Restart" (this is a bug in the game that causes to display the torpor too high until a restart)
+* Imprinting-bug: the game sometimes "forgets" to increase the stat-values after a caring-action. Usually that gets resolved after a server-restart. => Try the extraction again the next day (most servers do a restart at night).
 * wrong determination of the tamed/wild-status => set the status of the creature manually
 * you're on an unofficial server with different multipliers. Ask your admin to give you the numbers and adjust the ones in the Settings
 * if all of the above does not help the tool may have a bug => Upload a screenshot of the inventory where you can see the total-level and stat-values with the species-name and if you're playing on an official or unofficial server and send me the link. Either here on github in the [Issue-section](https://github.com/cadon/ARKStatsExtractor/issues) or on [reddit](https://www.reddit.com/user/cadbig).
