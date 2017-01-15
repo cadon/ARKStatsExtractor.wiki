@@ -1,8 +1,18 @@
 # Library
+## Colors
+### Creature-Names
+* Green highlighted creature name: The creature has a top-stat (no other creature in your library of the same species has a higher level in that stat). This creature is good for breeding.
+* Light-brown highlighted and greyed out: the creature is marked as dead
+* greyed out: the creature is marked as not available for breeding, e.g. if it belongs to a different tribe
+
+### Stat-Levels
+* Background-color: The greener the color, the higher the stat-level
+* strong / light color: the background is strongly colored if it is a top-stat, else it's colored lightly
+
 ## Columns in Library
 * Name: Name of the creature
 * Owner: Owner of the creature
-* S: Sex
+* S: Sex (♀ is female,♂ is male)
 * HP: Wild levels in Health
 * St: Wild levels in Stamina
 * Ox: Wild levels in Oxygen
