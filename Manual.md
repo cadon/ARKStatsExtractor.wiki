@@ -2,6 +2,7 @@
 There are some external resources made by other people you can check out as well:
 
 ## Smart Breeding
+* [Video: Starter Guide: Settings, Extracting by TimmyCarbine](https://www.youtube.com/watch?v=zOYvKhLAHL4)
 * [Video: How to use Smart Breeding by CyberAngel67](https://www.youtube.com/watch?v=KOpXpU-mcP0)
 * [Video: How to use Smart Breeding for breeding high-level creatures by jonesy-gaming](https://www.youtube.com/watch?v=Kdgmezn5fKA), [extended version](https://www.youtube.com/watch?v=SbOiyCKZuJg)
 * [Guide about SmartBreeding by lovelyg4m3r](https://docs.google.com/document/d/1m3zuxV9AmL_OVGEBj06N2RQj_xM4zDK1Y7kxS45Ozvg/edit)
