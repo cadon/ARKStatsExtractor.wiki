@@ -23,4 +23,4 @@ Keep in mind, these values are all again affected by the global stat-multipliers
 Load the created file via File -> Load additional values...
 
 ## Examples
-For the mod Classic Flyers there's already a [finished file](https://raw.githubusercontent.com/cadon/ARKStatsExtractor/master/ARKBreedingStats/classicalFlyers.json) you can download.
+For the mod Classic Flyers there's already a file included in the release in the json-folder.
