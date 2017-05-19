@@ -19,6 +19,9 @@ In the example, the new species "MyDinoSpecies" has a base-value of HP of 700, w
 
 Keep in mind, these values are all again affected by the global stat-multipliers, e.g. with a TameAdd-global-multiplier of 0.14, the additive taming bonus of 0.5 becomes 0.07 ingame.
 
+## Where to find these values
+The easiest way is to ask the creator of the mod if they can post the data. If you have access to the devkit-files, the data is usually in the files `DinoCharacterStatusComponent_BP_[Creature]` where `[Creature]` is specifying the species (it's not always called exactly like in the game). Some numbers for taming (e.g. needed affinity) are located usually in a file called `[Creature]_Character_BP`.
+
 ## Loading the values
 Load the created file via File -> Load additional values...
 
