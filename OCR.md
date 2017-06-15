@@ -1,6 +1,7 @@
 OCR is the process to "read" the values from the ARK-screen. Since v0.23.0 the OCR can be adjusted for different resolutions or GUI-scalings. To do so, go to the OCR-tab. To create a ocr-config-file, follow these steps:
 
 * Create a screenshot with an inventory of a creature.
+* In the tab "Output" check the checkbox "Enable logging and editing"
 * Drag&drop the file on the large empty area to start the ocr.
 * Adjust the reading-areas in the Labels-tab.
 * The label-height has to be exactly like the font-size. For comparison, the pipe-character | covers the whole height of the font (you can name a creature to see it in the gui). As example, in 1920x1080 and 100% gui the font-size is 15 (px) for the stats, 18 for the labels creature-name, level and tribe and 13 for the owner-label.
