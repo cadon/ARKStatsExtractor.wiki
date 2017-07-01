@@ -8,3 +8,5 @@ Save the library-file in a folder which is shared with your tribe-members via a 
 Probably it's not wrong. Most other stat-tester are only made for wild creatures. Melee damage does get a bonus after taming which causes stat-tester which are only made for wild creatures to display too high numbers.
 #### Can I use this tool when I have mods that alter the stat-values?
 Yes, if you have the specific values the mod uses you can create a json-file and load it with File - Load additional Values... To see how to create such a file, see [[Mod Values]]. For the Classical-Flyers-Mod there's already a [file you can download](https://raw.githubusercontent.com/cadon/ARKStatsExtractor/master/ARKBreedingStats/classicalFlyers.json) for using.
+#### Are there useful Mods I can use with this tool?
+If you are playing on an unofficial server that allows mods, you can try the [Super Spyglass Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=793605978) that lets you see all the levels of a creature ingame.
