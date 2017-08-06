@@ -18,8 +18,11 @@ Any characters that don't match a key-word from the list below will not be chang
 * {cpr}: {sex_short}{date_short}{hp}{stam}{oxy}{food}{weight}{dmg}{effImp}
 * {date_short}: yy-MM-dd, e.g. 2017-04-22
 * {date_compressed}: yyMMdd
-* {time_short}: hh:mm:ss
-* {time_compressed}: hhmmss
+* {times_short}: hh:mm:ss
+* {times_compressed}: hhmmss
+* {time_short}: hh:mm
+* {time_compressed}: hhmm
+* {n}: if the generated name already exists, the smallest number that makes the name unique is added. E.g. if you pattern is `{species} {n}`, and you have a creatures named "Rex 1" and "Rex 3", the next rex is named "Rex 2".
 
 ### Breeding-levels
 
