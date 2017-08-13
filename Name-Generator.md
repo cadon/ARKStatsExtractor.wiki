@@ -38,5 +38,8 @@ Any characters that don't match a key-word from the list below will not be chang
 ### Other
 
 * {effImp}: Taming-effectiveness or Imprinting (depending if the creature was bred or tamed)
+* {gen}: Number of generations
+* {gena}: Number of generations in letters, e.g. generation 0 is 'A', generation 1 is 'B', generation 26 is 'AA' etc.
+* {muta}: Number of mutations
 * {rnd}: random number 100000 - 999999
 * {tn}: number of creatures of the current species in the library + 1
