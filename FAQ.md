@@ -5,7 +5,7 @@ If you really only want a list of your dinos, better use a spreadsheet. If you w
 #### How can I share the list with my tribe-members and edit simultaneosly?
 Save the library-file in a folder which is shared with your tribe-members via a sharing-service. All users have to check "Autosave" and "Autoload" in the settings and that's it. After an edit the file is synchronized between all users and the autoload makes sure it's displayed with the new info.
 #### Why does the tool extract a too low level of the melee-damage?
-Probably it's not wrong. Most other stat-tester are only made for wild creatures. Melee damage does get a bonus after taming which causes stat-tester which are only made for wild creatures to display too high numbers.
+Probably it's not wrong. Most other stat-tester are only made for wild creatures. Melee damage (and food for some species) gets a bonus after taming which causes stat-tester which are only made for wild creatures to display too high levels.
 #### Can I use this tool when I have mods that alter the stat-values?
 Yes, if you have the specific values the mod uses you can create a json-file and load it with File - Load additional Values... To see how to create such a file, see [[Mod Values]]. For the Classical-Flyers-Mod there's already a [file you can download](https://raw.githubusercontent.com/cadon/ARKStatsExtractor/master/ARKBreedingStats/classicalFlyers.json) for using.
 #### Are there useful Mods I can use with this tool?
