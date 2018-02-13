@@ -4,6 +4,7 @@
 
 In ARK:
  1) Setup ARK with Filmmaker's mod bluescreen, or similar simple background
+ 1) LeaveMeAlone, Fly  (spectator mode does not work for this)
  1) Set to night, cancel weather
  1) Disable creature movement
  1) Spawn creature
@@ -29,3 +30,31 @@ Testing:
  1) Copy your new images across
  1) Select a creature of the correct species
  
+## Detailed Process
+
+In ARK:
+
+ 1) You'll need a plain-color background to aid background removal later on. It may be possible to use a clear patch of sky, but the [Ark Filmmakers Kit](https://steamcommunity.com/sharedfiles/filedetails/?id=645735492) makes the process easier:\
+`gfi filmmaker`
+ 1) God mode, not spectator mode  (which does not allow interacting with a target):\
+`LeaveMeAlone | Fly`
+ 1) Set to night, cancel weather:\
+`SetTimeOfDay 2:00 | CE stoptime` (but the actual time needed seems to depend on your day/night cycle settings)
+ 1) Turn off ambient occlusion option (removes some shadows).
+ 1) Disable creature movement:\
+`PlayersOnly`
+ 1) Spawn creature:\
+`spawndino "Blueprint'/Game/PrimalEarth/Dinos/Dodo/Dodo_Character_BP.Dodo_Character_BP'" 500 0 0 120`
+ 1) Position any lights needed then adjust gamma to give a clear image. You want a good balance between not too many dark patches and not over exposed, e.g. `gamma 1.1`
+ 1) Position yourself, remembering final image will be square, and ensuring you are still targeting the creature.
+ 1) Enable global pause to stop all movement (you will no longer be able to look around):\
+`SetGlobalPause true`
+ 1) Set all regions to white:\
+`SetTargetDinoColor 0 18 | SetTargetDinoColor 1 18 | SetTargetDinoColor 2 18 | SetTargetDinoColor 3 18 | SetTargetDinoColor 4 18 | SetTargetDinoColor 5 18`
+ 1) Capture the first screenshot, used for blending. Ensure you capture the entire screen.
+ 1) Set all regions to their key colors:\
+`SetTargetDinoColor 0 1 | SetTargetDinoColor 1 2 | SetTargetDinoColor 2 3 | SetTargetDinoColor 3 5 | SetTargetDinoColor 4 4 | SetTargetDinoColor 5 6`
+ 1) Capture the second screenshot, used for region masking. Ensure you capture the entire screen.
+ 1) Turn off global pause:\
+`SetGlobalPause false`
+
