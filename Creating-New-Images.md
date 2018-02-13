@@ -1,6 +1,8 @@
-## Overview
+Some information for creating new creature images. ASB requires two images - one using colors to show regions and the other to show lightness. Although many of the original images were created in ARK Dev Kit, you can create your own ingame.
 
-(more details to follow)
+Instructions are shown for the ingame portion and using GIMP to process the output, but other tools would work.
+
+## Overview
 
 In ARK:
  1) Setup ARK with Filmmaker's mod bluescreen, or similar simple background
