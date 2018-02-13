@@ -58,3 +58,16 @@ In ARK:
  1) Turn off global pause:\
 `SetGlobalPause false`
 
+Image processing, using [GIMP](https://www.gimp.org/) as an example:
+ 1) GIMP can capture the screenshots, resulting in two separate images of the entire game screen.
+ 1) Copy the entire color region mask image and paste it as a layer in the white/blend image (Paste As -> New Layer).
+ 1) Use the crop tool to crop the image to a square region containing the creature. Setting 'Fixed: Aspect ratio' to '1:1' forces the crop to be square.
+ 1) Ensure both layers have Alpha channels (right click layer, Add Alpha Channel)
+ 1) Create a selection for the background (using a combination of the Fuzzy Selection Tool and the lasso).
+ 1) Erase the background of both layers (using the same selection).
+ 1) Duplicate the white blend layer (right click layer, Duplicate Layer) and invert it (Colors -> Invert).
+ 1) Move the inverted layer to the very top. You should now have inverted, then colors, then the plain white image.
+ 1) Select the inverted layer and set its mode to Overlay (setting is above the list of layers, above Opacity) - you should see the color mask image brighten up in the dark spots.
+ 1) Image->Scale Image to 256x256.
+ 1) Show only the original white layer and File->Export to `<Species>.png`
+ 1) Show only the inverted and color mask layers then File-Export to `<Species>_m.png`
