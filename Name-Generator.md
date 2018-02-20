@@ -2,7 +2,7 @@ In the extractor, the "g"-button near the creature's name can be used to automat
 
 ## Usage
 
-To use this feature, a naming-pattern has to be defined in the settings. E.g. a pattern like `{species_shortu} {sex_short}-{hp} {dmg}` could create a name like "ARGT F-38 40" for a female argentavis with 38 levels in HP and 40 levels in damage.
+To use this feature, a naming-pattern has to be defined by right-clicking on the "G"-button near the creature-name input. E.g. a pattern like `{species_shortu} {sex_short}-{hp} {dmg}` could create a name like "ARGT F-38 40" for a female argentavis with 38 levels in HP and 40 levels in damage.
 
 Any characters that don't match a key-word from the list below will not be changed. E.g. a pattern like `{species} (Joe's)` will create a name that consists of the species and " (Joe's)" appended.
 
