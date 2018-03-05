@@ -8,6 +8,7 @@ There are some external resources made by other people you can check out as well
 * [Video: Short introduction and how to Share Library with Tribe-Mates](https://www.youtube.com/watch?v=RR6mfT1_MlM)
 * [Video: Anleitung auf deutsch von Sam McLeun](https://www.youtube.com/watch?v=KWkUCX7TP7Y)
 * [Guide about SmartBreeding by lovelyg4m3r](https://docs.google.com/document/d/1m3zuxV9AmL_OVGEBj06N2RQj_xM4zDK1Y7kxS45Ozvg/edit)
+* [Video: Mutations and Smart Breeding](https://www.youtube.com/watch?v=rVWshk5ZdWI)
 
 ## Breeding in general
 * [Breeding on the ARK-Wiki](https://ark.gamepedia.com/Breeding)
