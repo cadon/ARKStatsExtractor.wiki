@@ -1,4 +1,6 @@
-If you have no access to the stat-multipliers on the server, you can try to find them out. This needs a bit time and some calculations. It's a bit cumbersome to do, so if you by any chance have the possibility to get the plain numbers from the admin, take that way. This guide should be only the last resort and isn't garantueed to give the needed numbers.
+If you have no access to the stat-multipliers on the server, you can try to find them out. This needs a bit time and trial and error. It can become a bit cumbersome to do, so if you by any chance have the possibility to get the plain numbers from the admin, take that way. This guide should be only the last resort and isn't garantueed to give the needed numbers.
+
+To make things easier, you can use the stat-multiplier-testing, which can be enabled in the settings - general - dev-tools. It allows in an easy way to change all relevant settings to find the correct ones. You also can calculate multipliers dependant on the other multipliers. It's not fully automatic, but makes the process much easier.
 
 ### Wild-Level
 _Mostly these values are not changed from their default value of 1._
