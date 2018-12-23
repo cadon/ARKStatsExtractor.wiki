@@ -1,3 +1,8 @@
+**OBSOLETE**<br/>
+**Ark-tools import has been replaced by Savegame importing. It no longer requires installing _ark-tools_ and supports importing mutation counts. See [the importing page](https://github.com/cadon/ARKStatsExtractor/wiki/Importing-Creatures#savegame-importing) for more informaion.**
+
+***
+
 If you play single player or have access to the saved Ark from the server you can use ark-tools to import all tamed creatures in bulk.
 
 ## Setup
