@@ -19,7 +19,7 @@ _Steam only._
 Ark can create an export file that ASB can read, even if you play on a server. 
 * Walk up to a creature in Ark, open it's control wheel and selection **Options**, then **Export Dino**.
 * Note: If you play on a server and want ancestry and mutation data included, you must click **Show Ancestors** in the creature's inventory before exporting.
-* In the Settings "Import Exported" tab, point it to your export folder, which will be something like:
+* In the Settings **Import Exported** tab, point it to your export folder, which will be something like:
   * `<Drive>:\SteamLibrary\steamapps\common\ARK\ShooterGame\Saved\DinoExports\<steam id>`
   * `<Drive>:\Program Files (x86)\ArkGame\ArkGameData\ShooterGame\Saved\DinoExports\<steam id>`
 * Import the export using the **File->Import exported Creatures**
