@@ -10,6 +10,7 @@ All methods except savegame importing require correct server multipliers to be s
 _Can only be used if you have direct access to the .ark save file._
 
 Configure the location of your savegames in Settings **Import Savegame** tab.<br/>
+If necessary, force a save in-game with the command `saveworld` or `cheat saveworld`.<br/>
 Activate the import using the **File->Import from Savegame** menu entry.
 
 ## Ark Exports
