@@ -28,6 +28,18 @@ Additionally to the stat-values you can alter more values:
 ## Where to find these values
 The easiest way is to ask the creator of the mod if they can post the data. If you have access to the devkit-files, the data is usually in the files `DinoCharacterStatusComponent_BP_[Creature]` where `[Creature]` is specifying the species (it's not always called exactly like in the game). Some numbers for taming (e.g. needed affinity) are located usually in a file called `[Creature]_Character_BP`.
 
+### How to find the values ingame
+If you don't get the values from the mod-dev or the dev-kit, you can find them ingame. This needs some time and calculations.
+* Start a singleplayer game with the mod enabled, with the option `Singleplayer` disabled, and all the stat-multipliers set to 1.
+* Repeat for all species:
+  * spawn in a level 1 creature, knock it out and note the `base`-values of all stats (e.g. 200)
+  * spawn in some level 10 creature, knock them out and find the smallest increase in each stat. Divide this number by the base-number, this is the `wildLevel`-value (e.g. smallest larger than base-value is 210, so increase is 10, so `wildLevel` is 10/200 = 0.05)
+  * forcetame a creature (console-command `playersonly` to freeze, `forcetame` while looking at the creature), add xp (mount the creature, add xp with `addexperience 10000 0 1`) note each stat-value, level up each stat exactly once, note each stat-value again, divide first value by last to get `tamedLevel`-value (e.g. stat-value is 300, after applying one level it increases to 330, so `tamedLevel` is 330/300 = 0.1)
+  * take an untamed creature, note all stat-values (after knocking it out), hit it until the taming-effectiveness (TE)reaches 0 %, then tame it (command `dotame` while looking at it, do not use forcetame, this will give it 100 % TE), compare the stat-values to the pre-tame ones and note each difference which is the `tamingAdd`-value
+  * take an untamed creature, note all stat-values as V1 (after knocking it out), forcetame it and note the stat-values again as V2. The `tamingAffinity`-value now equals `(V2 / (V1 + tamingAdd)) - 1`.
+
+Some vanilla species have an additional multiplier for the health once tamed, this makes things more complicated, but probably few mods use this extra multiplier. See the complete [stat-calculation formulas](https://ark.gamepedia.com/Creature_Stats_Calculation) for more infos.
+
 ## Loading the values
 Load the created file via File -> Load additional values...
 
