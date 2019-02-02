@@ -16,6 +16,7 @@
   * [part 3](https://www.youtube.com/watch?v=RorDeAi4nYs)
 
 ### Guides
+* [Manual with pictures by Ibsemand](https://imgur.com/a/q3I3s)
 * [Guide about SmartBreeding by lovelyg4m3r (google docs)](https://docs.google.com/document/d/1m3zuxV9AmL_OVGEBj06N2RQj_xM4zDK1Y7kxS45Ozvg/edit)
 
 ## Breeding in general
