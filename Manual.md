@@ -1,19 +1,5 @@
 # External resources
-There are some external resources made by other people you can check out as well:
-
-## Smart Breeding
-* [Video: Starter Guide: Settings, Extracting by TimmyCarbine](https://www.youtube.com/watch?v=zOYvKhLAHL4)
-* [Video: How to use Smart Breeding by CyberAngel67](https://www.youtube.com/watch?v=KOpXpU-mcP0)
-* [Video: How to use Smart Breeding for breeding high-level creatures by jonesy-gaming](https://www.youtube.com/watch?v=Kdgmezn5fKA), [extended version](https://www.youtube.com/watch?v=SbOiyCKZuJg)
-* [Video: Short introduction and how to Share Library with Tribe-Mates](https://www.youtube.com/watch?v=RR6mfT1_MlM)
-* [Video: Anleitung auf deutsch von Sam McLeun](https://www.youtube.com/watch?v=KWkUCX7TP7Y)
-* [Guide about SmartBreeding by lovelyg4m3r](https://docs.google.com/document/d/1m3zuxV9AmL_OVGEBj06N2RQj_xM4zDK1Y7kxS45Ozvg/edit)
-* [Video: Mutations and Smart Breeding](https://www.youtube.com/watch?v=rVWshk5ZdWI)
-
-## Breeding in general
-* [Breeding on the ARK-Wiki](https://ark.gamepedia.com/Breeding)
-* [Video: Breeding-Guide by TimmyCarbine](https://www.youtube.com/watch?v=mHnYnvL-icU)
-* [Breeding-Guide by lovelyg4m3r](https://docs.google.com/document/d/1dew8CE5B5h1OX27_tOasawKLbu7zW6qpv3Y4XXcPs2Y/edit)
+There are external resources (mostly videos) about Smart Breeding and breeding in Ark in general, check them out on [[External Resources]].
 
 # Howto Extract the stats used for breeding
 
