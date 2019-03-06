@@ -14,6 +14,7 @@
 * [Smart Breeding Mega Rexes by Monkeypuzzle part 1](https://www.youtube.com/watch?v=e6VpEfq2-ss)
   * [part 2](https://www.youtube.com/watch?v=NMsDBpCOXLo)
   * [part 3](https://www.youtube.com/watch?v=RorDeAi4nYs)
+* [In Depth Guide to breed OP Dinos (48 min) by Phaedread](https://www.youtube.com/watch?v=dqtLj2lPCSE)
 
 ### Guides
 * [Manual with pictures by Ibsemand](https://imgur.com/a/q3I3s)
