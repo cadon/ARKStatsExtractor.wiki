@@ -1,5 +1,5 @@
 There are four ways to get creature data into ASB:
-* If you have direct access to the saved .ark file use **savegame importing**
+* If you play single-player or have direct access to the saved .ark file use **savegame importing**
 * If you play on Steam use **Ark exports**
 * You can give **OCR** a try, which has its [own page here](https://github.com/cadon/ARKStatsExtractor/wiki/OCR)
 * Typing values in manually
