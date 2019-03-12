@@ -7,7 +7,7 @@ There are four ways to get creature data into ASB:
 All methods except savegame importing require correct server multipliers to be setup and correct.
 
 ## Savegame Importing
-_Can only be used if you have direct access to the .ark save file._
+_Can only be used if you play single-player or have direct access to the .ark save file._
 
 Configure the location of your savegames in Settings **Import Savegame** tab.<br/>
 If necessary, force a save in-game with the command `saveworld` or `cheat saveworld`.<br/>
