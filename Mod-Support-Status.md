@@ -10,9 +10,11 @@ This is how mods were traditionally supported and involves a lot of manual work.
 
 ### Auto-generated Method
 
-This is a new method for supporting mods within ASB. Its status is current extremely EXPERIMENTAL, but this page will be used to track the testing status and quality of support for each mod.
+This is a new method for supporting mods within ASB. We will track the testing status and quality of support for each mod here in the table below.
 
 If you use any of these, please give us feedback on [Discord](https://discord.gg/qCYYbQK).
+
+**!!! Note: Available soon (needs work in ASB to support) !!!**
 
 |Mod|ID|Status|
 |:-|:-|:-|
