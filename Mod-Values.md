@@ -2,6 +2,9 @@ To add values that differ from the official values, you can load a file with the
 
 This method can also be used if you have a mod that adds new creatures.
 
+## Loading a file with extra values
+Load the created file via `File` -> `Load additional values…`. The file is usually located in the folder `json`.
+
 ## Create the additional-values file
 You need to [create](http://www.jsoneditoronline.org/) a [json-file](http://www.json.org/), that contains all the new data. If you ommit data for a value by setting it to `null`, the original (official) data is used.
 
@@ -39,9 +42,6 @@ If you don't get the values from the mod-dev or the dev-kit, you can find them i
   * take an untamed creature, note all stat-values as V1 (after knocking it out), forcetame it and note the stat-values again as V2. The `tamingAffinity`-value now equals `(V2 / (V1 + tamingAdd)) - 1`.
 
 Some vanilla species have an additional multiplier for the health once tamed, this makes things more complicated, but probably few mods use this extra multiplier. See the complete [stat-calculation formulas](https://ark.gamepedia.com/Creature_Stats_Calculation) for more infos.
-
-## Loading the values
-Load the created file via File -> Load additional values...
 
 ## Examples
 For the mod Classic Flyers there's already a file included in the release in the json-folder.
