@@ -14,6 +14,23 @@
   * lightly colored: not a top-stat
   * nearly white: stat is not considered in top-stat calculation (even if the stat is a top-stat, it's not strongly colored). To set which stats are considered, set in the library - bottom-left in the tab `Stats`
 
+## Order of the Species in the Library
+You can set any order you like for the species in the library. Create a file called `sortNames.txt` in the json-folder of the application and write the name of a species followed by an `@`-sign and the sorting name for each species in a row.
+### Examples
+If you want to have the Rex sorted at the beginning, you could write `Rex@aaa` in a row, which gives the Rex the sorting value of `aaa` and displays it before any other regular species.
+
+To display all wyvern-variants near each other, use
+```
+Fire Wyvern@Wyvern Fire
+Ice Wyvern@Wyvern Ice
+Poison Wyvern@Wyvern Poison
+Lightning Wyvern@Wyvern Lighting
+```
+You can also use regular expressions ([more info about regex](https://www.regular-expressions.info/)) to create sort names, so writing
+`^(.*) Wyvern@Wyvern $1` will result in the same order as the example above.
+
+To sort all aberrant variants near their vanilla counterparts, you can use `^Aberrant (.*)@$1 aberrant`.
+
 ## Columns in Library
 * Name: Name of the creature
 * Owner: Owner of the creature
