@@ -5,7 +5,7 @@
 * gold highlighted creature name: The creature has only top-stats (no other creature in your library of the same species has a higher level in any stat). You cannot get better creatures by breeding anymore (except with mutations).
 * light-brown highlighted and greyed out: the creature is marked as dead
 * greyed out: the creature is marked as not available for breeding, e.g. if it belongs to a different tribe
-* text colored red: The creature's level is greater than `Settings` - `Maximum Levels on Server` - `Max Total Level`, e.g. on official servers these creatures will despawn. To disable this highlighting set the setting to 0.
+* text colored red: If all possible domesticated levels are applied to this creature, the total level will be greater than `Settings` - `Maximum Levels on Server` - `Max Total Level`, e.g. on official servers these creatures will despawn when all levels are spend. To disable this highlighting set the setting to 0.
 
 ### Stat-Levels
 * Background-color: The hue represents the value of the stat-level, red means low, green means high. The range covered can be set `Settings` - `Maximum Levels on Server` - `Max Graph Level`
