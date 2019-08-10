@@ -24,4 +24,4 @@ If you don't know how often you leveled up the stat, have a look at the sums und
 
 If that doesn't help, a definitive way to find out the levels is to breed the creature with a creature you know the levels and then look at the levelups of the offspring. If it doesn't have inherited the levels of the known parent you now have the levels of your current creature.
 
-If a stat or contorl is red, see [[Extraction issues]].
+If a stat or control is red, see [[Extraction issues]].
