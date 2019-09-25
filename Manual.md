@@ -3,7 +3,7 @@ There are external resources (mostly videos) about Smart Breeding and breeding i
 
 # Howto Extract the stats used for breeding
 
-1. Open the invenvtory of the creature to see the current stat-values (making a screenshot may make things easier)
+1. Open the inventory of the creature to see the current stat-values (making a screenshot may make things easier)
 2. Open ARK Smart Breeding and go to the "Extractor"-tab.
 3. Choose the correct species in the dropdown and enter the level and the stat-values
 4. Click "Extract Level Distribution"
