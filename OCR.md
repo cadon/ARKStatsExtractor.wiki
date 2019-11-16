@@ -11,13 +11,13 @@ OCR is the process to "read" the values from the ARK-screen. Since v0.23.0 the O
 * If a line isn't present, it should be ignored, e.g. if a creature has no imprinting, this line will result in gibberish and will be ignored after the OCR. Also, if a creature has no oxygen-stat, the stats below that are shifted upwards by one row, this will be recognized automatically.
 * The sex-symbol should be included in the OCR-label. Usually the symbol is larger than the other text of the creature's name, so it will be cut off at the top and the bottom. Later if you calibrate the settings, just select the sex-symbol that was read by the OCR, set the correct character to ♀ or ♂ (the unicode-symbols) and save it as a new character. The application will then set the sex of the read creature automatically.
 
-![Labels](https://github.com/cadon/ARKStatsExtractor/blob/master/img/labels.jpg)
+![Labels](https://github.com/cadon/ARKStatsExtractor/blob/master/docs/img/labels.jpg)
 
 Note the labels are very close to the top of the letters, but have some space below (numbers are rather on the upper part of the possible range). The exact positioning and line-height might require some trial and error later.
 ### Character-templates
 * For a start it's best to automatically create templates for all the letters from a font-file, so you have something for each letter to work with. For this you can use the character-set already filled in the edit-input right of the "Calibrate from Font" button. The gui ingame currently uses the font **Sansation-Bold**, but you can use any font that looks similar to the one used (the more similar the better, of course, and the less adjustments later have to be done). Set the font-size you want and select the font you want to use.
 
-![Font-creation](https://github.com/cadon/ARKStatsExtractor/blob/master/img/createfont.png)
+![Font-creation](https://github.com/cadon/ARKStatsExtractor/blob/master/docs/img/createfont.png)
 
 In this example we create character templates in the font-size 15, because that's the label-height for the stat-values and thus is the expected font-size for the stat-values. Repeat this step for each required font-size, until there are character templates for each label-height that are set in the label-editor.
 
