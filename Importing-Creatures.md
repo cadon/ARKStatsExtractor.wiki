@@ -16,6 +16,8 @@ Activate the import using the **File->Import from Savegame** menu entry.
 ## Ark Exports
 _Steam only._
 
+[Video tutorial on Youtube by TheShiftyG](https://www.youtube.com/watch?v=yeD9kGLTXuk)
+
 Ark can create an export file that ASB can read, even if you play on a server. 
 * Walk up to a creature in Ark, open it's control wheel (default hold `E`) and selectn **Options**, then **Export Dino**.
 * Note: If you play on a server and want ancestry and mutation data included, you must click **Show Ancestors** in the creature's inventory before exporting.
