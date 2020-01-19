@@ -76,6 +76,16 @@ The syntax is `{{#if: isTopXX | text if true | text if false }}`. `XX` has to be
 #### replace
 `{{#replace: text | find | replaceBy }}`, e.g. `{{#replace: {species} | Abberant | Ab }}` will result in `Ab Rex` for an `Aberrant Rex`.
 
+#### customreplace
+`{{#customreplace: text }}` will check if the text is listed in a specific json file and then replace it with the according value. The file could look like
+```
+{
+  "Allosaurus": "Allo",
+  "Snow Owl": "Owl"
+}
+```
+For this file, `{{#customreplace: {species} }}` will transform Snow Owl to Owl for a snow owl and will do nothing for a rex. That way for all species (or other text) custom replacings can be specified. That file has to be named customReplacings.json and needs to be in the json-folder of ASB (i.e. in the ASB folder for the zip-version or the local-data folder for the installed version).
+
 #### div
 Divide by. `{{#div: number | divisor }}`, can be used to display stat-values in thousands, e.g. '`{{#div: {hp_vb} | 1000 }}kHP' will result in `12kHP` if a creature has a stat value of 12540 for HP.
 
