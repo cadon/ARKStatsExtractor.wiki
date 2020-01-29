@@ -10,7 +10,7 @@ There are external resources (mostly videos) about Smart Breeding and breeding i
 5. Now you can see the wild- and domesticated levelups of the different stats. If stats or controls are yellow or red, see below.
 6. Store your creature in the library to compare it to others and see which one is the best for your next breeding session.
 
-(or check out [Importing Creatures](../Importing-Creatures) for automatic methods)
+(or check out [Importing Creatures](../wiki/Importing-Creatures) for automatic methods)
 
 ## What to do if a stat is yellow?
 
