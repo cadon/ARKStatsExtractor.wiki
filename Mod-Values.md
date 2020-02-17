@@ -1,3 +1,9 @@
+To use ASB with mods, you can select them in a list in the mod manager (Menu Settings - Mod Values Manager). Currently only mods that are listed there are supported.
+
+***
+
+### The info below according manually created mod-value-files is out of date and does not work currently
+***
 To add values that differ from the official values, you can load a file with the deviations. This is **not necessary** if your server only has different global stat-multipliers, these can be adjusted in the settings. This procedure is only necessary, if you use a mod that changes stat-values of species, e.g. the Classic Flyers-mod.
 
 This method can also be used if you have a mod that adds new creatures.
