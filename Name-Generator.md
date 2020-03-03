@@ -23,8 +23,10 @@ For a complete list of possible key-words see the pattern editor in the applicat
 * `{n}`: if the name is not unique, the smallest possible number is appended (only creatues with a given sex are considered).
 
 * `{highest1s}`: the abbreviation of the name of the highest stat of that creature.
+* `{highest2s}`: the abbreviation of the name of the second highest stat of that creature. (works up to `{highest4s}`)
 * `{highest1l}`: the level of the highest stat of that creature.
-* `{n}`: if the generated name already exists, the smallest number that makes the name unique is added. E.g. if you pattern is `{species} {n}`, and you have a creatures named "Rex 1" and "Rex 3", the next rex is named "Rex 2".
+* `{highest2l}`: the level of the second highest stat of that creature. (works up to `{highest4l}`)
+* `{n}`: if the generated name already exists, the smallest number that makes the name unique is added. E.g. if you pattern is `{species} {n}`, and you have a creatures named `Rex 1` and `Rex 3`, the next rex is named `Rex 2` and then the next `Rex 4`, `Rex 5` etc.
 
 ### Breeding-levels
 * `{hp}`: Health
@@ -84,10 +86,13 @@ The syntax is `{{#if: isTopXX | text if true | text if false }}`. `XX` has to be
   "Snow Owl": "Owl"
 }
 ```
-For this file, `{{#customreplace: {species} }}` will transform Snow Owl to Owl for a snow owl and will do nothing for a rex. That way for all species (or other text) custom replacings can be specified. That file has to be named customReplacings.json and needs to be in the json-folder of ASB (i.e. in the ASB folder for the zip-version or the local-data folder for the installed version).
+For this file, `{{#customreplace: {species} }}` will transform Snow Owl to Owl for a snow owl and will do nothing for a rex. That way for all species (or other text) custom replacings can be specified. That file has to be named **customReplacings.json** and needs to be in the json-folder of ASB (i.e. in the ASB folder for the zip-version or the local-data folder for the installed version).
 
 #### div
 Divide by. `{{#div: number | divisor }}`, can be used to display stat-values in thousands, e.g. '`{{#div: {hp_vb} | 1000 }}kHP' will result in `12kHP` if a creature has a stat value of 12540 for HP.
+
+#### float_div
+Divide by with possible float numers as result. `{{#float_div: number | divisor | formatString }}`, can be used to display stat-values in thousands with decimal digits, e.g. '`{{#div: {hp_vb} | 1000 | F2 }}kHP' will result in `12.54kHP` if a creature has a stat value of 12540 for HP.
 
 #### padleft
 `{{#padleft: number | length | padding character }}`, e.g. `{{#padleft: {hp_vb} | 8 | 0 }}`
