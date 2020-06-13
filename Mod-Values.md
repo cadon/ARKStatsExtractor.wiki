@@ -1,40 +1,118 @@
-To use ASB with mods, you can select them in a list in the mod manager (Menu Settings - Mod Values Manager). Currently only mods that are listed there are supported.
+To use ASB with mods, you can select them in a list in the mod manager (Menu `Settings` - `Mod value manager…`).
 
-***
-
-### The info below according manually created mod-value-files is out of date and does not work currently
-***
-To add values that differ from the official values, you can load a file with the deviations. This is **not necessary** if your server only has different global stat-multipliers, these can be adjusted in the settings. This procedure is only necessary, if you use a mod that changes stat-values of species, e.g. the Classic Flyers-mod.
-
-This method can also be used if you have a mod that adds new creatures.
-
-## Loading a file with extra values
-Load the created file via `File` -> `Load additional values…`. The file is usually located in the folder `json`.
+For mods that are not listed there, you can create the needed file manually. This page describes how to do that.
 
 ## Create the additional-values file
-You need to [create](http://www.jsoneditoronline.org/) a [json-file](http://www.json.org/), that contains all the new data. If you ommit data for a value by setting it to `null`, the original (official) data is used.
+The files use the [json-format](https://www.json.org/), there are [editors](https://jsoneditoronline.org/) that can help with the creation.
 
-The file has to have the following format:
+### Manifest file
+First you need a manifest file, this is like an index with a list of all custom mod files. The file needs to be in the json-folder of ASB and be named `_manifestCustom.json`.
 
-`{"species":[
-{"name":"Argentavis","statsRaw":[null,[750,0.1,0.1],null,null,null,null,[null,null,0.025],null]},{"name":"Pelagornis","statsRaw":[null,[320,0.1,0.1],null,null,null,null,[null,null,0.025],null]},
-{"name":"MyDinoSpecies","statsRaw":[[700,0.2,0.27,0.5,0],[175,0.1,0.1,0,0],[150,0.1,0.1,0,0],[3000,0.1,0.1,0,0.15],[250,0.02,0.04,0,0],[1,0.05,0.1,1,0.4],[1,0,0.025,0.5,0],[420,0.06,0,0.5,0]]}
-]}`
+See this example for the needed format of the manifest file:
 
-The order of the stats is `HP, St, Ox, Fo, We, Dm, Sp, To.`
+`{
+	"format": "1.12",
+	"files": {
+		"myCustomValuesFile.json": {
+			"version": "1",
+			"mod": { "id": "my custom mod id", "tag": "myModTag", "title": "This is my custom Mod value file" }
+		},
+		"myOtherCustomValuesFile.json": {
+			"version": "1.2.3",
+			"mod": { "id": "customModId2", "tag": "MyCustomMod", "title": "Second Mod by me" }
+		}
+	}
+}`
 
-The order of the stat-values is `Base, wildLevel, tamedLevel, tamingAdd, tamingAffinity`.
+### Mod value file
+This file contains the actual info about the species in the mod. It needs to be named like stated in the manifest file. The id has to be unique and equal to the id stated in the manifest file.
 
-In the example, the new species "MyDinoSpecies" has a base-value of HP of 700, which is increased by 20% (=0.2) each wild-level, increased by 27% each tamed level and it gets an additive taming bonus of 0.5.
+See this example for a modfile:
+
+`{
+	"version": "1",
+	"format": "1.12",
+	"mod": {
+		"id": "my custom mod id",
+		"tag": "myModTag",
+		"title": "This is my custom Mod value file"
+	},
+	"species": [
+		{
+			"name": "RexKing",
+			"blueprintPath": "/Game/Mods/myModTag/RexKing/RexKing_Character_BP_Modded.RexKing_Character_BP_Modded",
+			"fullStatsRaw": [
+				[ 1000, 0.2, 0.27, 0.5, 0 ],
+				[ 800, 0.1, 0.1, 0, 0 ],
+				[ 400, 0.06, 0, 0.5, 0 ],
+				[ 150, 0.1, 0.1, 0, 0 ],
+				[ 3500, 0.1, 0.1, 0, 0 ],
+				null,
+				null,
+				[ 400, 0.02, 0.04, 0, 0 ],
+				[ 1, 0.05, 0.1, 0.5, 0.4 ],
+				[ 1, 0, 0, 0, 0 ],
+				null,
+				null
+			],
+			"immobilizedBy": [],
+			"breeding": {
+				"gestationTime": 0,
+				"incubationTime": 20000,
+				"eggTempMin": 37,
+				"eggTempMax": 40,
+				"maturationTime": 500000,
+				"matingCooldownMin": 70000,
+				"matingCooldownMax": 200000
+			},
+			"colors": [
+				{
+					"name": "Body Main",
+					"colors": [
+						"Dino Dark Orange",
+						"Dino Dark Red",
+					]
+				},
+				{
+					"name": "Back",
+					"colors": [
+						"BigFoot5",
+						"Black",
+					]
+				},
+				null,
+				null,
+				null,
+				null
+			],
+			"taming": {
+				"nonViolent": true,
+				"violent": false,
+				"tamingIneffectiveness": 2.5,
+				"affinityNeeded0": 9000,
+				"affinityIncreasePL": 300,
+				"wakeAffinityMult": 1.5,
+				"wakeFoodDeplMult": 2,
+				"foodConsumptionBase": 0.003,
+				"foodConsumptionMult": 200.057
+			},
+			"TamedBaseHealthMultiplier": 1,
+			"NoImprintingForSpeed": false,
+			"doesNotUseOxygen": false,
+			"displayedStats": 927
+		}
+	]
+}`
+
+* The order for the stats are Health, Stamina, Torpidity, Oxygen, Food, Water, Temperature, Weight, MeleeDamageMultiplier, SpeedMultiplier, TemperatureFortitude, CraftingSpeedMultiplier. Stats that are not used can be set to `null`.
+* The order of the stat-values is `Base, wildLevel, tamedLevel, tamingAdd, tamingAffinity`.
+* The value of `displayedStats` is a bit flag for the stats the are displayed. Usually it's `927` which equals `1110011111`, i.e. the first 5 stats are displayed (i.e. HP to Food), the next two stats are hidden (i.e. Water and Temperature), and the next three stats are displayed again (i.e. Weight, Damage and Speed). Note that in the binary representation you "read" from right to left to get the stat indices which are displayed. If you're unsure how that works, just use `927` and it should be fine.
+
+In the example, the new species "RexKing" has a base-value of HP of 1000, which is increased by 20% (=0.2) each wild-level, increased by 27% each tamed level and it gets an additive taming bonus of 0.5.
 
 Keep in mind, these values are all again affected by the global stat-multipliers, e.g. with a TameAdd-global-multiplier of 0.14, the additive taming bonus of 0.5 becomes 0.07 ingame.
 
-### More adjustments
-Additionally to the stat-values you can alter more values:
-* `"NoImprintingForSpeed"`: can have the values `false` or `true`
-* `"TamedBaseHealthMultiplier"`: a double (decimal) number.
-
-## Where to find these values
+## Where to find the needed values
 The easiest way is to ask the creator of the mod if they can post the data. If you have access to the devkit-files, the data is usually in the files `DinoCharacterStatusComponent_BP_[Creature]` where `[Creature]` is specifying the species (it's not always called exactly like in the game). Some numbers for taming (e.g. needed affinity) are located usually in a file called `[Creature]_Character_BP`.
 
 ### How to find the values ingame
@@ -48,6 +126,3 @@ If you don't get the values from the mod-dev or the dev-kit, you can find them i
   * take an untamed creature, note all stat-values as V1 (after knocking it out), forcetame it and note the stat-values again as V2. The `tamingAffinity`-value now equals `(V2 / (V1 + tamingAdd)) - 1`.
 
 Some vanilla species have an additional multiplier for the health once tamed, this makes things more complicated, but probably few mods use this extra multiplier. See the complete [stat-calculation formulas](https://ark.gamepedia.com/Creature_Stats_Calculation) for more infos.
-
-## Examples
-For the mod Classic Flyers there's already a file included in the release in the json-folder.
