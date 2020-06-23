@@ -10,7 +10,8 @@ First you need a manifest file, this is like an index with a list of all custom 
 
 See this example for the needed format of the manifest file:
 
-`{
+```
+{
 	"format": "1.12",
 	"files": {
 		"myCustomValuesFile.json": {
@@ -22,14 +23,16 @@ See this example for the needed format of the manifest file:
 			"mod": { "id": "customModId2", "tag": "MyCustomMod", "title": "Second Mod by me" }
 		}
 	}
-}`
+}
+```
 
 ### Mod value file
 This file contains the actual info about the species in the mod. It needs to be named like stated in the manifest file. The id has to be unique and equal to the id stated in the manifest file.
 
 See this example for a modfile:
 
-`{
+```
+{
 	"version": "1",
 	"format": "1.12",
 	"mod": {
@@ -102,7 +105,8 @@ See this example for a modfile:
 			"displayedStats": 927
 		}
 	]
-}`
+}
+```
 
 * The order for the stats are Health, Stamina, Torpidity, Oxygen, Food, Water, Temperature, Weight, MeleeDamageMultiplier, SpeedMultiplier, TemperatureFortitude, CraftingSpeedMultiplier. Stats that are not used can be set to `null`.
 * The order of the stat-values is `Base, wildLevel, tamedLevel, tamingAdd, tamingAffinity`.
