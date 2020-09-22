@@ -77,6 +77,7 @@ The syntax is `{{#if: isTopXX | text if true | text if false }}`. `XX` has to be
 
 #### replace
 `{{#replace: text | find | replaceBy }}`, e.g. `{{#replace: {species} | Abberant | Ab }}` will result in `Ab Rex` for an `Aberrant Rex`.
+Spaces are removed and ignored from the find and replace string. If they should be considered, use `&nbsp;` for a space.
 
 #### customreplace
 `{{#customreplace: text }}` will check if the text is listed in a specific json file and then replace it with the according value. The file could look like
