@@ -108,6 +108,7 @@ See this example for a modfile:
 }
 ```
 
+* To get the correct blueprint path, export the creature values in game (look at creature, hold E, Options, Export Data), then open the export file in the export folder. The blueprint path is the value of the key `DinoClass`. Sometimes there is a `_C` at the end, which is not part of the used blueprint path in ASB, so just ommit that.
 * The order for the stats are Health, Stamina, Torpidity, Oxygen, Food, Water, Temperature, Weight, MeleeDamageMultiplier, SpeedMultiplier, TemperatureFortitude, CraftingSpeedMultiplier. Stats that are not used can be set to `null`.
 * The order of the stat-values is `Base, wildLevel, tamedLevel, tamingAdd, tamingAffinity`.
 * The value of `displayedStats` is a bit flag for the stats the are displayed. Usually it's `927` which equals `1110011111`, i.e. the first 5 stats are displayed (i.e. HP to Food), the next two stats are hidden (i.e. Water and Temperature), and the next three stats are displayed again (i.e. Weight, Damage and Speed). Note that in the binary representation you "read" from right to left to get the stat indices which are displayed. If you're unsure how that works, just use `927` and it should be fine.
