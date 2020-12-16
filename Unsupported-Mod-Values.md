@@ -1,6 +1,6 @@
 This page contains values files for mods that are not supported and will not be updated regularly, but still may be useful.
 
-To use one of these files you need to download it to you ASB's `json` directory (select *Settings* -> *Open json data folder* in ASB to find it) and add an index for it into your own custom `_manifestCustom.json`. Instructions for adding to the custom manifest are below.
+To use one of these files you need to download it to your ASB's `json` directory (select *Settings* -> *Open json data folder* in ASB to find it) and add an index for it into your own custom `_manifestCustom.json`. Instructions for adding to the custom manifest are below.
 
 | Mod ID | Name | File | Date | State |
 | ------ | ---- | ---- | ---- | ----- |
