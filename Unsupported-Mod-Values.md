@@ -38,3 +38,5 @@ As an example, to add the Caballus values file you would take the header fields 
     }
 }
 ```
+
+Please ensure your file contains valid JSON using a tool such as https://jsononline.net/json-validator or https://jsonlint.com/.
