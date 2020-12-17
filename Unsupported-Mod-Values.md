@@ -1,12 +1,12 @@
 This page contains values files for mods that are not supported and will not be updated regularly, but still may be useful.
 
-To use one of these files you need to download it to your ASB's `json` directory (select *Settings* -> *Open json data folder* in ASB to find it) and add an index for it into your own custom `_manifestCustom.json`. Instructions for adding to the custom manifest are below.
+To use one of these files you need to download it to your ASB's `json/values` directory (select *Settings* -> *Open json data folder* in ASB to open the `json` folder, then open the `values` folder in it) and add an index for it into your own custom `_manifestCustom.json`. Instructions for adding to the custom manifest are below.
 
 | Mod ID | Name | File | Date | State |
 | ------ | ---- | ---- | ---- | ----- |
 | 1679826889 | Caballus | [1679826889-Cavallus.json](https://gist.githubusercontent.com/coldino/4e7c0b22719737b455ecf14f5688277a/raw/fa4fab8620383a7ff6bf66478043413347cd73ed/1679826889-Cavallus.json) | 2020-12-16 | Untested but should work |
 
-For ASB to recognise any of these custom values files you download they must be added to a file `_manifestCustom.json` (also within the `json` directory).
+For ASB to recognise any of these custom values files you download they must be added to a file `_manifestCustom.json` (also within the `json/values` directory).
 
 An example empty `_manifestCustom.json` file would look like:
 
