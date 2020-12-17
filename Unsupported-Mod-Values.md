@@ -4,7 +4,18 @@ To use one of these files you need to download it to your ASB's `json/values` di
 
 | Mod ID | Name | File | Date | State |
 | ------ | ---- | ---- | ---- | ----- |
-| 1679826889 | Caballus | [1679826889-Cavallus.json](https://gist.githubusercontent.com/coldino/4e7c0b22719737b455ecf14f5688277a/raw/fa4fab8620383a7ff6bf66478043413347cd73ed/1679826889-Cavallus.json) | 2020-12-16 | Untested but should work |
+| 538986229 | Annunaki Genesis | [538986229-Genesis.json](https://gist.githubusercontent.com/coldino/6cdda0c34dce32b0af678443ee3be985/raw/538986229-Genesis.json) | 2020-12-16 | Untested |
+| 843960973 | Dragontail | [843960973-Dragontail.json](https://gist.githubusercontent.com/coldino/6cdda0c34dce32b0af678443ee3be985/raw/843960973-Dragontail.json) | 2020-12-16 | Untested |
+| 916417001 | Ebenus Astrum | [916417001-EbenusAstrum.json](https://gist.githubusercontent.com/coldino/6cdda0c34dce32b0af678443ee3be985/raw/916417001-EbenusAstrum.json) | 2020-12-16 | Untested |
+| 972887420 | Jurassic Park Expansion | [972887420-JPark.json](https://gist.githubusercontent.com/coldino/6cdda0c34dce32b0af678443ee3be985/raw/972887420-JPark.json) | 2020-12-16 | Untested |
+| 1169020368 | Ark Creatures Rebalanced | [1169020368-Trex.json](https://gist.githubusercontent.com/coldino/6cdda0c34dce32b0af678443ee3be985/raw/1169020368-Trex.json) | 2020-12-16 | Untested |
+| 1188224480 | Tamable Alphas by Ogdaonly | [1188224480-OgAlphas.json](https://gist.githubusercontent.com/coldino/6cdda0c34dce32b0af678443ee3be985/raw/1188224480-OgAlphas.json) | 2020-12-16 | Untested |
+| 1558114752 | Dino hybrids & more | [1558114752-Radioactive.json](https://gist.githubusercontent.com/coldino/6cdda0c34dce32b0af678443ee3be985/raw/1558114752-Radioactive.json) | 2020-12-16 | Untested |
+| 1679826889 | Caballus | [1679826889-Cavallus.json](https://gist.githubusercontent.com/coldino/6cdda0c34dce32b0af678443ee3be985/raw/1679826889-Cavallus.json) | 2020-12-16 | Untested |
+| 1880357240 | Sanctuary Overhaul | [1880357240-SanctuaryOverhaul.json](https://gist.githubusercontent.com/coldino/6cdda0c34dce32b0af678443ee3be985/raw/1880357240-SanctuaryOverhaul.json) | 2020-12-16 | Untested |
+| 1912090921 | Scratchy Claws Improved Flyers | [1912090921-WNRQdinos.json](https://gist.githubusercontent.com/coldino/6cdda0c34dce32b0af678443ee3be985/raw/1912090921-WNRQdinos.json) | 2020-12-16 | Untested |
+| 1989252120 | ARK Reclamation | [1989252120-Ark-Reclamation.json](https://gist.githubusercontent.com/coldino/6cdda0c34dce32b0af678443ee3be985/raw/1989252120-Ark-Reclamation.json) | 2020-12-16 | Untested |
+| 2212177129 | Sids Hybrids | [2212177129-Hybridthing.json](https://gist.githubusercontent.com/coldino/6cdda0c34dce32b0af678443ee3be985/raw/2212177129-Hybridthing.json) | 2020-12-16 | Untested |
 
 For ASB to recognise any of these custom values files you download they must be added to a file `_manifestCustom.json` (also within the `json/values` directory).
 
