@@ -6,7 +6,7 @@ For mods that are not listed there, you can create the needed file manually. Thi
 The files use the [json-format](https://www.json.org/), there are [editors](https://jsoneditoronline.org/) that can help with the creation.
 
 ### Manifest file
-First you need a manifest file, this is like an index with a list of all custom mod files. The file needs to be in the json-folder of ASB and be named `_manifestCustom.json`.
+First you need a manifest file, this is like an index with a list of all custom mod files. The file needs to be in the folder `json/values`-folder of ASB (to open the json folder goto the menu `Settings`-`Open json data folder…`) and the files's name needs to be `_manifestCustom.json`.
 
 See this example for the needed format of the manifest file:
 
