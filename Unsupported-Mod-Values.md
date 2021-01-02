@@ -2,6 +2,9 @@ This page contains values files for mods that are not supported and will not be 
 
 To use one of these files you need to download it to your ASB's `json/values` directory (select *Settings* -> *Open json data folder* in ASB to open the `json` folder, then open the `values` folder in it) and add an entry for it into your own custom `_manifestCustom.json`. Instructions for adding to the custom manifest are below.
 
+
+### One-time Generated Files
+
 | Mod ID | Name | File | Date | State |
 | ------ | ---- | ---- | ---- | ----- |
 | 538986229 | Annunaki Genesis | [538986229-Genesis.json](https://gist.githubusercontent.com/coldino/6cdda0c34dce32b0af678443ee3be985/raw/538986229-Genesis.json) | 2020-12-16 | Untested |
@@ -16,6 +19,14 @@ To use one of these files you need to download it to your ASB's `json/values` di
 | 1912090921 | Scratchy Claws Improved Flyers | [1912090921-WNRQdinos.json](https://gist.githubusercontent.com/coldino/6cdda0c34dce32b0af678443ee3be985/raw/1912090921-WNRQdinos.json) | 2020-12-16 | Untested |
 | 1989252120 | ARK Reclamation | [1989252120-Ark-Reclamation.json](https://gist.githubusercontent.com/coldino/6cdda0c34dce32b0af678443ee3be985/raw/1989252120-Ark-Reclamation.json) | 2020-12-16 | Untested |
 | 2212177129 | Sids Hybrids | [2212177129-Hybridthing.json](https://gist.githubusercontent.com/coldino/6cdda0c34dce32b0af678443ee3be985/raw/2212177129-Hybridthing.json) | 2020-12-16 | Untested |
+
+### Community Supplied
+
+| Mod ID | Name | File | Date | State |
+| ------ | ---- | ---- | ---- | ----- |
+| 1083349027 | Naj's Speedy Flyers<br/>(with ini defaults included -thanks to Jilreign) | [NSFU-SpeedyFlyersUpdate.json](https://pastebin.com/raw/XBq7TbzE) | 2020-12-09 | Reported good |
+
+## Instructions
 
 For ASB to recognise any of these custom values files you download they must be added to a file `_manifestCustom.json` (also within the `json/values` directory).
 
