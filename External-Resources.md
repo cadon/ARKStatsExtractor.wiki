@@ -9,12 +9,15 @@
 * [How to use Smart Breeding for breeding high-level creatures by jonesy-gaming](https://www.youtube.com/watch?v=Kdgmezn5fKA)
   * [extended version](https://www.youtube.com/watch?v=SbOiyCKZuJg)
 * [Short introduction and how to Share Library with Tribe-Mates by Lost Boys Gaming](https://www.youtube.com/watch?v=RR6mfT1_MlM)
-* [Anleitung auf deutsch von Sam McLeun](https://www.youtube.com/watch?v=KWkUCX7TP7Y)
 * [Mutations and Smart Breeding by PommieGamer](https://www.youtube.com/watch?v=rVWshk5ZdWI)
 * [Smart Breeding Mega Rexes by Monkeypuzzle part 1](https://www.youtube.com/watch?v=e6VpEfq2-ss)
   * [part 2](https://www.youtube.com/watch?v=NMsDBpCOXLo)
   * [part 3](https://www.youtube.com/watch?v=RorDeAi4nYs)
 * [In Depth Guide to breed OP Dinos (48 min) by Phaedread](https://www.youtube.com/watch?v=dqtLj2lPCSE)
+#### German
+* [Anleitung auf deutsch von Sam McLeun](https://www.youtube.com/watch?v=KWkUCX7TP7Y)
+#### Italian
+* [Guida completa by  Giaco91Tv](https://www.youtube.com/watch?v=O4awrNLbE3c)
 
 ### Guides
 * [Manual with pictures by Ibsemand](https://imgur.com/a/q3I3s)
