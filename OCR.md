@@ -31,8 +31,6 @@ Note the labels are very close to the top of the letters, but have some space be
 When the labels are set, the OCR needs to know how the characters look like. For that in the `Manage` tab - `Pattern recognition settings` enable `Train recognition`. This will display an input for unknown characters and the OCR will recognize these characters if they are similar enough later.
 If you have the font file of the Ark UI (**Sansation-Bold**), you can also calibrate the OCR with that. In the `Manage` tab - `Add OCR Patterns` click on `Automatic creation of OCR Patterns from font` and select the font file.
 
-![Font-creation](https://github.com/cadon/ARKStatsExtractor/blob/master/docs/img/createfont.png)
-
 ## Adjustments
 * Now the ocr should work at least for the digits. Regarding letters there is some work left, especially if the font size is different (if a name of a creature or tribe is long, ARK downscales it so it still fits on the available area). For adjusting, perform an ocr (i.e. drag & drop a screenshot on the area or click on the `Read Values from ARK Window` button) and check the recognized characters in the `Output` tab. If a character is not or wrongly recognized, select it in the vertical list on the right. The recognized pattern is shown in the `Recognized` area, the template pattern is shown in the `Template` area. Enter the correct character in the textinput in the `Template` control, then in the `Recognized` control click on `Save as template`, so the recognized pattern is added as a template for the entered character.
 
