@@ -9,4 +9,11 @@ This walkthrough will cover the most recent version (0.28.6.1) and was written o
 ### Anti-virus Warnings
 You may be alerted by your anti-virus software that this file is unrecognized, has infrequent downloads, or any other number of reasons. If you downloaded the app from the official site, these are false positives as many anti-virus software will err on the side of caution and flag anything it can not immediately verify as a good file. My anti-virus has an option the select the program as a "Trusted Source" and does not cause problems with updates or reinstalling the program. Your results may vary, but rest assured, there is absolutely no viruses or other malicious code within ASB.
 
+## Settings
 Continue with adjusting the application to your server settings, see [[Settings]].
+
+## Creature Mods
+If you use mods that alter the stats of species, e.g. Classic Flyers, Gaia, you need to load a specific file for the mod, so ASB can handle the mod species. To select a mod file, select the menu `Settings` - `Mod value manager…`. If the mod is not listed there, you can create a custom mod file, see [[Mod-Values]] for further info.
+
+## Importing
+See [[Importing-Creatures]]
