@@ -15,7 +15,7 @@ To use one of these files you need to download it to your ASB's `json/values` di
 | 1169020368 | Ark Creatures Rebalanced | [1169020368-Trex.json](https://gist.githubusercontent.com/coldino/6cdda0c34dce32b0af678443ee3be985/raw/1169020368-Trex.json) | 2020-12-16 | Untested |
 | 1188224480 | Tamable Alphas by Ogdaonly | [1188224480-OgAlphas.json](https://gist.githubusercontent.com/coldino/6cdda0c34dce32b0af678443ee3be985/raw/1188224480-OgAlphas.json) | 2020-12-16 | Untested |
 | 1558114752 | Dino hybrids & more | [1558114752-Radioactive.json](https://gist.githubusercontent.com/coldino/6cdda0c34dce32b0af678443ee3be985/raw/1558114752-Radioactive.json) | 2020-12-16 | Untested |
-| 1679826889 | Caballus | [1679826889-Cavallus.json](https://gist.githubusercontent.com/alex4401/2aa7eda26aa8575a138f4ec86964647f/raw/1679826889-Cavallus.json) | 2021-03-24 | Untested |
+| 1679826889 | Caballus | [1679826889-Cavallus.json](https://gist.githubusercontent.com/alex4401/2aa7eda26aa8575a138f4ec86964647f/raw/1679826889-Cavallus.json) | 2021-05-15 | Untested |
 | 1880357240 | Sanctuary Overhaul | [1880357240-SanctuaryOverhaul.json](https://gist.githubusercontent.com/coldino/6cdda0c34dce32b0af678443ee3be985/raw/1880357240-SanctuaryOverhaul.json) | 2020-12-16 | Untested |
 | 1912090921 | Scratchy Claws Improved Flyers | [1912090921-WNRQdinos.json](https://gist.githubusercontent.com/coldino/6cdda0c34dce32b0af678443ee3be985/raw/1912090921-WNRQdinos.json) | 2020-12-16 | Untested |
 | 1989252120 | ARK Reclamation | [1989252120-Ark-Reclamation.json](https://gist.githubusercontent.com/coldino/6cdda0c34dce32b0af678443ee3be985/raw/1989252120-Ark-Reclamation.json) | 2020-12-16 | Untested |
@@ -50,8 +50,8 @@ As an example, to add the Caballus values file you would take the header fields 
     "format": "1.12",
     "files": {
         "1679826889-Cavallus.json": {
-            "version": "319.29.1605273806",
-            "format": "1.13",
+	     "version": "327.19.1620885431",
+	     "format": "1.14-flyerspeed",
             "mod": {
                 "id": "1679826889",
                 "tag": "Cavallus",
