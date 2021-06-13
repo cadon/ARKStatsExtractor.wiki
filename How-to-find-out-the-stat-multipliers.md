@@ -2,6 +2,14 @@ If you have no access to the stat-multipliers on the server, you can try to find
 
 To make things easier, you can use the stat-multiplier-testing, which can be enabled in the settings - general - dev-tools. It allows in an easy way to change all relevant settings to find the correct ones. You also can calculate multipliers dependant on the other multipliers. It's not fully automatic, but makes the process much easier.
 
+### What you need
+It gets much easier if you have a mod like the super / awesome spyglass to see the creature levels.
+You need the stat values of
+* a low level wild creature
+* a tamed one with low TE (e.g. punch it while taming)
+* the same tamed creature with exactly 1 level applied to all possible stats
+* a bred creature with high imprinting which has been cryoed and uncryoed before reading the stats
+
 ### Wild-Level
 _Mostly these values are not changed from their default value of 1._
 
@@ -20,3 +28,8 @@ The multiplicative taming-bonus depends on the taming-effectiveness, so if you t
 Once you have all the other numbers, you can go for the tamed-level-multipliers. These are easier, but you need a creature that you can level easily, so preferably a carnivore.
 
 So far you should be able to extract the post-tame stats of that creature. Once you can levelup a stat, note down the original value, level up and check if the Tester-tab gives the same increase. If not, adjust the TameLevel-multiplier for that stat until the value looks good.
+
+### StatScaleMultiplier for imprinted bred creatures
+You need an unleveled bred and imprinted creature. Due to a bug in ARK it's important to cryo and uncryo the according creature before proceeding, some values are not displayed correctly for bred creatures when not doing so and the multiplier determination might fail or result in wrong numbers.
+
+In the multiplier tester enter the value for the imprinting bonus and the value for torpidity with the according level (for unleveled creatures the torpidity level is one less than the creature's level). Click on the `IBM` button in the torpidity row at the right and note the calculated IBM-value from the top.
