@@ -26,3 +26,6 @@ Tags can be used to create suggestions for only the creatures of one owner or of
 
 ## Mutations
 You can exclude all creatures in the suggestions that exceed a certain number of mutations with the mutation limit input. E.g. if you only want to breed creatures that have no mutations at all, set this value to `0`. To disable filtering out creatures by their mutation count set the value to `-1`.
+
+## Even / Odd levels
+If you care if a stat level is even or odd (that plays a role if you want to go for 254 or 255 levels with mutations (the latter cannot be leveled manually anymore), you can enable `Settings` - `General` - `Breeding Planner` - `Highlight even / odd levels`. With that setting odd levels are colored purple-ish and even levels cyan-ish.
