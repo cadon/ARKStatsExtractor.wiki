@@ -35,7 +35,7 @@ An example empty `_manifestCustom.json` file would look like:
 
 ```json
 {
-    "format": "1.12",
+    "format": "1.14-flyerspeed",
     "files": {
     }
 }
