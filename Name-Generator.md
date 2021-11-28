@@ -64,7 +64,7 @@ For a complete list of possible key-words see the pattern editor in the applicat
 * `{rnd}`: random number 100000 - 999999
 * `{tn}`: number of creatures of the current species in the library + 1
 
-### Functions
+## Functions
 Functions can be used for more complex patterns. They are enclosed by double brackets and start with a hash. In general they look like `{{#functionName: parameter1 | parameter2 | parameter3 }}`. Functions can be nested, e.g. `{{#casing: {{#substring: {species} | 0 | 4 }} | U }}` will result in `ANKY` for an `Ankylosaurus`.
 
 #### If
@@ -106,3 +106,9 @@ Divide by with possible float numers as result. `{{#float_div: number | divisor 
 
 #### format
 `{{#format: number | formatString }}`, e.g. `{{#format: {hp_vb} | 000000 }}` For possible format-strings see [Numeric format string](https://docs.microsoft.com/en-us/dotnet/standard/base-types/standard-numeric-format-strings?view=netframework-4.8).
+
+## Special character escaping
+The characters `{`, `|` and `}` are used in the function syntax, if you want to literally use these characters in the resulting name, use
+* `&lcub;` for `{`
+* `&vline;` for `|`
+* `&rcub;` for `}`.
