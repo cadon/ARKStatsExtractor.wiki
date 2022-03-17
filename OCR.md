@@ -1,4 +1,4 @@
-OCR is the process to "read" the stat values from the ARK-screen. This is an alternative to [[Importing Creatures]], e.g. an exported creature file. OCR is not perfect and may misread some characters.
+[Optical character recognition](https://en.wikipedia.org/wiki/Optical_character_recognition) (OCR) is the process to "read" the stat values from the ARK-screen. This is an alternative to [[Importing Creatures]], e.g. an exported creature file. OCR is not perfect and may misread some characters.
 
 ## Using OCR
 When configured correctly, you can enable the OCR button in the `settings` - `OCR` - `Show OCR button instead of import button`. Then click on `Read Values from ARK Window` to start OCR, it will read the stat values and enter them in the stats extractor.
