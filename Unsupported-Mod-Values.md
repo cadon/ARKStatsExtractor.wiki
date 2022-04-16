@@ -19,6 +19,7 @@ To use one of these files you need to download it to your ASB's `json/values` di
 | 1838617463 | Fjordur | [1838617463-Fjordur.json](https://gist.githubusercontent.com/alex4401/2205956f339dcb5b9c448cd4291d22b8/raw/031e4c68f94fb506d3c00395b0118629f2e5cf40/1838617463-Fjordur.json) | 2021-12-11 | Untested |
 | 1880357240 | Sanctuary Overhaul | [1880357240-SanctuaryOverhaul.json](https://gist.githubusercontent.com/coldino/6cdda0c34dce32b0af678443ee3be985/raw/1880357240-SanctuaryOverhaul.json) | 2020-12-16 | Untested |
 | 1912090921 | Scratchy Claws Improved Flyers | [1912090921-WNRQdinos.json](https://gist.githubusercontent.com/coldino/6cdda0c34dce32b0af678443ee3be985/raw/1912090921-WNRQdinos.json) | 2020-12-16 | Untested |
+| 1979037318 | Shad's Critter Reworks | [1979037318](https://gist.githubusercontent.com/coldino/6cdda0c34dce32b0af678443ee3be985/raw/1979037318-IceWyverns.json) | 2022-04-16 | Untested |
 | 1989252120 | ARK Reclamation | [1989252120-Ark-Reclamation.json](https://gist.githubusercontent.com/coldino/6cdda0c34dce32b0af678443ee3be985/raw/1989252120-Ark-Reclamation.json) | 2020-12-16 | Untested |
 | 2212177129 | Sids Hybrids | [2212177129-Hybridthing.json](https://gist.githubusercontent.com/coldino/6cdda0c34dce32b0af678443ee3be985/raw/2212177129-Hybridthing.json) | 2020-12-16 | Untested |
 
