@@ -34,12 +34,14 @@ Testing:
  
 ## Detailed Process
 
-In ARK:
+### In ARK
 
  1) You'll need a plain-color background to aid background removal later on. It may be possible to use a clear patch of sky, but the [Ark Filmmakers Kit](https://steamcommunity.com/sharedfiles/filedetails/?id=645735492) makes the process easier:\
 `gfi filmmaker`
  1) God mode or creative mode, not spectator mode  (which does not allow interacting with a target):\
 `LeaveMeAlone | Fly | Ghost` or `GCM | Fly | Ghost`
+ 1) Disable blooming:\
+`r.bloomquality 0`
  1) Set to night, cancel weather:\
 `SetTimeOfDay 2:00 | CE stoptime` (but the actual time needed seems to depend on your day/night cycle settings)
  1) Turn off ambient occlusion option (removes some shadows).
@@ -60,11 +62,22 @@ In ARK:
  1) Turn off global pause:\
 `SetGlobalPause false`
 
+### Image Processing
+
 Image processing, using [GIMP](https://www.gimp.org/) as an example:
  1) GIMP can capture the screenshots, resulting in two separate images of the entire game screen.
  1) Copy the entire color region mask image and paste it as a layer in the white/blend image (Paste As -> New Layer).
  1) Use the crop tool to crop the image to a square region containing the creature. Setting 'Fixed: Aspect ratio' to '1:1' forces the crop to be square.
  1) Ensure both layers have Alpha channels (right click layer, Add Alpha Channel)
+
+The remaining steps can be done with the tool [ColorRegionMaskCreator](https://github.com/cadon/ColorRegionMaskCreator/releases/latest) or within GIMP as well
+#### with Color Region Mask Creator
+ 1) Save the cropped images
+    1) Show only the white blend layer and File->Export to `<Species>.png`
+    1) Show only the mask layer then File-Export to `<Species>_m.png`
+ 1) Move these files to the `in` folder of the Color Region Mask Creator and run it
+
+#### Continue with GIMP
  1) Create a selection for the background (using a combination of the Fuzzy Selection Tool and the lasso).
  1) Erase the background of both layers (using the same selection).
  1) Erase any teeth, claws and eyes (unmasked areas) from only the color mask.
