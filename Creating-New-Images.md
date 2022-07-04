@@ -51,10 +51,10 @@ Testing:
 `spawndino "Blueprint'/Game/PrimalEarth/Dinos/Dodo/Dodo_Character_BP.Dodo_Character_BP'" 500 0 0 120`
  1) Position any lights needed then adjust gamma to give a clear image. You want a good balance between not too many dark patches and not over exposed, e.g. `gamma 1.3`
  1) Tame the creature for easier positioning by looking at the creature and using `forcetame`
- 1) Position the creature by riding it to a good spot, using whistle commands (looking at creature and press `T` for Follow, press `U` for Stop All)
+ 1) Position the creature by riding it to a good spot and/or using whistle commands (looking at creature and press `T` for Follow, press `U` for Stop All)
  1) Disable `Ally looking` if the creature should not look at you. Go to the creature, hold the `E` key - `Behaviour` - `Disable ally looking`.
  1) To get a good posture you may want to use slowmotion with `slomo 0.1` before activating the global pause. Use `slomo 1` for the default speed.
- 1) Position yourself, remembering final image will be square, and ensuring you are still targeting the creature.
+ 1) Position yourself, remembering final image will be square, and ensuring you are still targeting the creature. To help that the color commands will be applied to the creature, i.e. that you look at the correct spot of the creature, the blink admin rifle can help: spawn it in with `cheat giveitem "Blueprint'/Game/Extinction/Weapon_AdminBlinkRifle/PrimalItem_WeaponAdminBlinkRifle.PrimalItem_WeaponAdminBlinkRifle'" 1 0 0`, right click until it get's yellow/green for the inspect mode, then make sure you see the creature infos.
  1) Enable global pause to stop all movement (you will no longer be able to look around):\
 `SetGlobalPause true`
  1) Set all regions to white:\
