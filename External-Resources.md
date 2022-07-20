@@ -23,8 +23,10 @@
 * [Manual with pictures by Ibsemand](https://imgur.com/a/q3I3s)
 * [Guide about SmartBreeding by lovelyg4m3r (google docs)](https://docs.google.com/document/d/1m3zuxV9AmL_OVGEBj06N2RQj_xM4zDK1Y7kxS45Ozvg/edit)
 
-## Breeding in general
-* [Breeding on the ARK-Wiki](https://ark.gamepedia.com/Breeding)
+## Ark Breeding in general
+* [Breeding on the ARK-Wiki](https://ark.wiki.gg/wiki/Breeding)
+* [Video: Breeding, Mutation Stacking, Colors by Tiia](https://www.youtube.com/watch?v=b_YZyMnMG_A)
 * [Video: Breeding-Guide by TimmyCarbine](https://www.youtube.com/watch?v=mHnYnvL-icU)
-* [Breeding-Guide by lovelyg4m3r](https://docs.google.com/document/d/1dew8CE5B5h1OX27_tOasawKLbu7zW6qpv3Y4XXcPs2Y/edit)
-* [Everything about mutations by Consolitude](https://www.youtube.com/watch?v=k3LHIjYUQZI)
+* [Doc: Breeding-Guide by lovelyg4m3r](https://docs.google.com/document/d/1dew8CE5B5h1OX27_tOasawKLbu7zW6qpv3Y4XXcPs2Y/edit)
+* [Video: Everything about mutations by Consolitude](https://www.youtube.com/watch?v=k3LHIjYUQZI)
+* [Video: Mutation Stacking by Tiia](https://www.youtube.com/watch?v=ocbVClsEdrk)
