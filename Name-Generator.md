@@ -72,6 +72,11 @@ A conditional expression first checks for a condition and then creates text depe
 
 The syntax is `{{#if: isTopXX | text if true | text if false }}`. `XX` has to be replaced with the English 2-letter abbreviation of the according stat, e.g. Hp for Health, St for Stamina, etc. (see list above). The text if false can be omitted. For example `{{#if: isTopHP | TopHP | noTopHP }}` will result in TopHP if the creature has a top stat in health and in noTopHP else. You can also use other patterns in the conditional expression like `{{#if: isTopHP | HP {hp} }}`, which will result in HP 42 if the creature has 42 levels in HP and if this is a top stat.
 
+#### Ifexpr
+Tests if a given condition is true, e.g. `{{#ifexpr: {species} == Ankylosaur | it's an Anky | it's not an Anky }}` or `{{#ifexpr: {hp} > 40 | good HP }}`
+
+[Example for if-else-switch](https://github.com/cadon/ARKStatsExtractor/issues/1293).
+
 #### substring
 `{{#substring: text | start | length }}`. Length can be ommited. If start is negative it takes the characters from the end. E.g. `{{#substring: {species} | 0 | 4 }}` will result in `Anky` for an `Ankylosaurus`.
 
