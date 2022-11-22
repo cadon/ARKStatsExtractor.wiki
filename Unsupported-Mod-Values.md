@@ -45,11 +45,11 @@ An example empty `_manifestCustom.json` file would look like:
 
 To add downloaded values files to the manifest you need to copy the `version`, `format` and `mod` sections from the head of the mod file to the manifest's `files` section.
 
-As an example, to add the Caballus values file you would take the header fields from `1679826889-Cavallus.json` and add them into the manifest's `files` section with the filename as key:
+As an example, to add the Caballus values file you would take the header fields from `1679826889-Cavallus.json` and add them into the manifest's `files` section with the filename as key, so the complete file looks like:
 
 ```json
 {
-    "format": "1.12",
+    "format": "1.14-flyerspeed",
     "files": {
         "1679826889-Cavallus.json": {
 	     "version": "327.19.1620885431",
