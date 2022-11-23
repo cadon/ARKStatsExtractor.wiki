@@ -3,6 +3,9 @@
 ## Using OCR
 When configured correctly, you can enable the OCR button in the `settings` - `OCR` - `Show OCR button instead of import button`. Then click on `Read Values from ARK Window` to start OCR, it will read the stat values and enter them in the stats extractor.
 
+## Set the application from which the text is read
+By default Smart Breeding reads the text from the local ARK game process, e.g. installed via Steam or Epic Games. If the game is displayed in another process, e.g. if you stream the game via gforce now or from a console like an XBox or Playstation, you need to adjust the process name from which the text is read in the Settings. In Smart Breeding go to `Settings` - `OCR` - `Capture from` and enter the exact process name that displays the game. The easiest way is to run that process, then select the process nem in the dropdown menu under the text field.
+
 ## Loading config file
 To make OCR work, you need a config file for the resolution of your screen (not the resolution in ARK). To load an OCR config file, go to the `OCR` tab, to the `OCR Info` tab and then in the `OCR config file` groupbox click on `load`.
 
