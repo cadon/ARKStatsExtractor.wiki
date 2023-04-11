@@ -12,14 +12,16 @@ See this example for the needed format of the manifest file:
 
 ```
 {
-	"format": "1.12",
+	"format": "1.14-flyerspeed",
 	"files": {
 		"myCustomValuesFile.json": {
 			"version": "1",
+			"format": "1.14-flyerspeed",
 			"mod": { "id": "my custom mod id", "tag": "myModTag", "title": "This is my custom Mod value file" }
 		},
 		"myOtherCustomValuesFile.json": {
 			"version": "1.2.3",
+			"format": "1.14-flyerspeed",
 			"mod": { "id": "customModId2", "tag": "MyCustomMod", "title": "Second Mod by me" }
 		}
 	}
@@ -34,7 +36,7 @@ See this example for a modfile:
 ```
 {
 	"version": "1",
-	"format": "1.12",
+	"format": "1.14-flyerspeed",
 	"mod": {
 		"id": "my custom mod id",
 		"tag": "myModTag",
