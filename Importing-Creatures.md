@@ -14,7 +14,7 @@ If necessary, force a save in-game with the command `saveworld` or `cheat savewo
 Activate the import using the **File->Import from Savegame** menu entry.
 
 ## Ark Exports
-_Steam only._
+_Steam and Epic only._
 
 [Video tutorial on Youtube by TheShiftyG](https://www.youtube.com/watch?v=yeD9kGLTXuk)
 
