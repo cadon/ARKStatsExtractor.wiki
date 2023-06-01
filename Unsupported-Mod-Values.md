@@ -15,6 +15,7 @@ To use one of these files you need to download it to your ASB's `json/values` di
 | 1169020368 | Ark Creatures Rebalanced | [1169020368-Trex.json](https://gist.githubusercontent.com/coldino/6cdda0c34dce32b0af678443ee3be985/raw/1169020368-Trex.json) | 2020-12-16 | Untested |
 | 1188224480 | Tamable Alphas by Ogdaonly | [1188224480-OgAlphas.json](https://gist.githubusercontent.com/coldino/6cdda0c34dce32b0af678443ee3be985/raw/1188224480-OgAlphas.json) | 2020-12-16 | Untested |
 | 1558114752 | Dino hybrids & more | [1558114752-Radioactive.json](https://gist.githubusercontent.com/coldino/6cdda0c34dce32b0af678443ee3be985/raw/1558114752-Radioactive.json) | 2020-12-16 | Untested |
+| 1564620729 | Phoenix Fix | [1564620729-PhoenixFix.json](https://gist.githubusercontent.com/BenCat07/e083d73b37d0cb1e97e451544ecf35b2/raw/43483bb1cadcf45aa6bd651e650948d47f222c1d/1564620729-PhoenixFix.json) | 2023-06-02 | Tested | 
 | 1679826889 | Caballus | [1679826889-Cavallus.json](https://gist.githubusercontent.com/alex4401/2aa7eda26aa8575a138f4ec86964647f/raw/1679826889-Cavallus.json) | 2021-05-15 | Untested |
 | 1838617463 | Fjordur | [1838617463-Fjordur.json](https://gist.githubusercontent.com/alex4401/2205956f339dcb5b9c448cd4291d22b8/raw/031e4c68f94fb506d3c00395b0118629f2e5cf40/1838617463-Fjordur.json) | 2021-12-11 | Untested |
 | 1880357240 | Sanctuary Overhaul | [1880357240-SanctuaryOverhaul.json](https://gist.githubusercontent.com/coldino/6cdda0c34dce32b0af678443ee3be985/raw/1880357240-SanctuaryOverhaul.json) | 2020-12-16 | Untested |
