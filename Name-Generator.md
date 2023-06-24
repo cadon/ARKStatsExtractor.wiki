@@ -137,7 +137,7 @@ Returns `newInRegion` if the region contains a color that is not yet available i
 Returns the index of the second parameter in the first parameter. If the string is not contained, an empty string will be returned. `{{#indexof: source string | string to find }}`, e.g. `{{#indexof: hello | ll }}` returns `2`.
 
 #### md5
-Returns the md5 hash of a given string. `{{#md5: string }}`, e.g. {{#md5: {hp}{st}{we} }}.
+Returns the md5 hash of a given string. `{{#md5: string }}`, e.g. `{{#md5: {hp}{st}{we} }}`.
 
 ## Special character escaping
 The characters `{`, `|` and `}` are used in the function syntax, if you want to literally use these characters in the resulting name, use
