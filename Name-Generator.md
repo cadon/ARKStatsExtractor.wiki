@@ -77,12 +77,21 @@ Tests if a given condition is true, e.g. `{{#ifexpr: {species} == Ankylosaur | i
 
 [Example for if-else-switch](https://github.com/cadon/ARKStatsExtractor/issues/1293).
 
+#### Expr
+Simple calculation with two operands and one operator. Possible operators are `+`, `-`, `*`, `/`. `{{#expr: expression }}`, e.g. `{{#expr: {hp} * 2 }}`.
+
+#### Len
+Returns the length of the passed string. `{{#len: string }}`, e.g. `{{#len: {isTophp}{isTopdm}{isTopwe} }}` returns the number of top stats.
+
 #### substring
 `{{#substring: text | start | length }}`. Length can be ommited. If start is negative it takes the characters from the end. E.g. `{{#substring: {species} | 0 | 4 }}` will result in `Anky` for an `Ankylosaurus`.
 
 #### replace
 `{{#replace: text | find | replaceBy }}`, e.g. `{{#replace: {species} | Abberant | Ab }}` will result in `Ab Rex` for an `Aberrant Rex`.
 Spaces are removed and ignored from the find and replace string. If they should be considered, use `&sp;` for a space.
+
+#### regexreplace
+Regex replacing. Use `&lcub;` instead `{`, `&vline;` instead `|` and `&rcub;` instead of `}`. `{{#regexreplace: text | pattern | replaceBy }}`, e.g. `{{#regexreplace: hp-st-we- | \\-$ | }}`
 
 #### customreplace
 `{{#customreplace: text }}` will check if the text is listed in a specific json file and then replace it with the according value. The file could look like
@@ -109,8 +118,26 @@ Divide by with possible float numers as result. `{{#float_div: number | divisor 
 #### casing
 `{{#casing: text | casingtype (U, L , T) }}`. U for UPPER, L for lower, T for Title. E.g. `{{#casing: {species} | U }}` will result in `REX` for a rex.
 
+#### time
+Displays the current date and / or time. `{{#time: formatString }}`, e.g. `{{#time: yyyy-MM-dd_HH:mm }}`.
+
 #### format
 `{{#format: number | formatString }}`, e.g. `{{#format: {hp_vb} | 000000 }}` For possible format-strings see [Numeric format string](https://docs.microsoft.com/en-us/dotnet/standard/base-types/standard-numeric-format-strings?view=netframework-4.8).
+
+#### format_int
+Like `#format`, but supports `x` in the format for hexadecimal representations. `{{#format_int: number | formatString }}`, e.g. `{{#format_int: {{#color: 0 }} | x2 }}`.
+
+#### color
+Returns the colorId of the region. If the second parameter is not empty, the color name will be returned. Unused regions will only return a value if the third value is not empty. `{{#color: regionId | return color name | return value even for unused regions }}`, e.g. `{{#color: 0 | true }}` returns the name of the color in the region 0.
+
+#### colorNew
+Returns `newInRegion` if the region contains a color that is not yet available in that species. Returns `newInSpecies` if that color is not yet available in any region of that species. `{{#colorNew: regionId }}`, e.g. `{{#colorNew: 0 }}`.
+
+#### indexOf
+Returns the index of the second parameter in the first parameter. If the string is not contained, an empty string will be returned. `{{#indexof: source string | string to find }}`, e.g. `{{#indexof: hello | ll }}` returns `2`.
+
+#### md5
+Returns the md5 hash of a given string. `{{#md5: string }}`, e.g. {{#md5: {hp}{st}{we} }}.
 
 ## Special character escaping
 The characters `{`, `|` and `}` are used in the function syntax, if you want to literally use these characters in the resulting name, use
