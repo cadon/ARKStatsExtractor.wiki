@@ -8,7 +8,7 @@
 * [How to use Smart Breeding by CyberAngel67](https://www.youtube.com/watch?v=KOpXpU-mcP0)
 * [How to use Smart Breeding for breeding high-level creatures by jonesy-gaming](https://www.youtube.com/watch?v=Kdgmezn5fKA)
   * [extended version](https://www.youtube.com/watch?v=SbOiyCKZuJg)
-* [Short introduction and how to Share Library with Tribe-Mates by Lost Boys Gaming](https://www.youtube.com/watch?v=RR6mfT1_MlM)
+* [Short introduction and how to Share Library with Tribe-Mates by Lost Boys Gaming](https://youtu.be/RR6mfT1_MlM?t=276)
 * [Mutations and Smart Breeding by PommieGamer](https://www.youtube.com/watch?v=rVWshk5ZdWI)
 * [Smart Breeding Mega Rexes by Monkeypuzzle part 1](https://www.youtube.com/watch?v=e6VpEfq2-ss)
   * [part 2](https://www.youtube.com/watch?v=NMsDBpCOXLo)
