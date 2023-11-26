@@ -15,6 +15,9 @@
 * Fr: Wild levels in Fortitude (most species don't use this stat)
 * Cr: Wild levels in Crafting Speed (most species don't use this stat)
 * To: Wild levels in Torpor (add 1 to have the total number of levels when tamed / hatched)
+* Stat abbreviations with suffixed `M`: mutated levels (ASA), e.g.
+  * HPM: Mutated levels in Health
+  * StM: Mutated levels in Stamina
 * Top: Number of (currently enabled) Top-stats
 * Tp%: Topness of the creature in percentage: the quotient of the creature's levels compared to the top-levels of all
 * Gen: Number of generations to the oldest non-bred ancestor
