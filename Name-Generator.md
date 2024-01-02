@@ -139,6 +139,12 @@ Returns the index of the second parameter in the first parameter. If the string 
 #### md5
 Returns the md5 hash of a given string. `{{#md5: string }}`, e.g. `{{#md5: {hp}{st}{we} }}`.
 
+#### ListName
+Reads a text file with names and returns the content of the given line (zero based, i.e. the first line is number 0). The text file has to be in the json folder (to open use the menu `Settings` - `open json data folder…`), the file's name has to be `creatureNames[optionalSuffix].txt`, where `[optionalSuffix]` can be stated in the function. `{{#listName: line | fileSuffix }}`. The files `creatureNames.txt`, `creatureNamesF.txt` and `creatureNamesM.txt` are given as example and will be overwritten with each update. To create your own files use a name like e.g. `creatureNames_myNamesF.txt` and the function like `{{#listName: {n} | _myNamesF }}`. If the line number is equal or larger than the available lines, the modulo is used, i.e. the counting starts at the first line.
+
+#### rand
+Returns a random integer, the parameter is either the max or the min and the max. `{{#rand: 100 }}` will return a random number in the range {0, 99}. `{{#rand: 20 | 101 }}` will return a random number in the range {20, 100}.
+
 ## Special character escaping
 The characters `{`, `|` and `}` are used in the function syntax, if you want to literally use these characters in the resulting name, use
 * `&lcub;` for `{`
