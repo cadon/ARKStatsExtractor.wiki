@@ -18,6 +18,8 @@
 * [Anleitung auf deutsch von Sam McLeun](https://www.youtube.com/watch?v=KWkUCX7TP7Y)
 #### Italian
 * [Guida completa by  Giaco91Tv](https://www.youtube.com/watch?v=O4awrNLbE3c)
+#### French
+* [Le guide de la repro avec Smart Breeding in Ark Survival Ascended](https://www.youtube.com/watch?v=3RvMUORFYhs)
 
 ### Guides
 * [Manual with pictures by Ibsemand](https://imgur.com/a/q3I3s)
