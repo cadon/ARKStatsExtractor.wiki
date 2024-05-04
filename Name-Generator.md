@@ -145,8 +145,14 @@ Reads a text file with names and returns the content of the given line (zero bas
 #### rand
 Returns a random integer, the parameter is either the max or the min and the max. `{{#rand: 100 }}` will return a random number in the range {0, 99}. `{{#rand: 20 | 101 }}` will return a random number in the range {20, 100}.
 
+#### list
+Formatting a list. Splits a string into elements, removes empty elements and joins them with a separator.
+`{{#list: list string | initial separator | final separator }}`. `{{#list: 10,,48,24, | , | , }}` will return `10,48,24`. `{{#list: 10,,48,24, | , | ,&sp; }}` will return `10, 48, 24`.
+
 ## Special character escaping
 The characters `{`, `|` and `}` are used in the function syntax, if you want to literally use these characters in the resulting name, use
 * `&lcub;` for `{`
 * `&vline;` for `|`
 * `&rcub;` for `}`.
+
+Parameters are trimmed, i.e. space and newlines are removed at the start and end. You can use `&sp;` to keep a space.
