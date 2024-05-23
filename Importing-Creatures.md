@@ -1,17 +1,11 @@
-There are four ways to get creature data into ASB:
-* If you play single-player or have direct access to the saved .ark file use **savegame importing**
-* If you play on Steam use **Ark exports**
-* You can give **OCR** a try, which has its [own page here](https://github.com/cadon/ARKStatsExtractor/wiki/OCR)
+There are five ways to get creature data into ASB:
 * Typing values in manually
+* If you play on Steam or Epic use **Ark exports**
+* If you can use mods, use the [export gun mod](https://www.curseforge.com/ark-survival-ascended/mods/ark-smart-breeding-export-gun)
+* If you play single-player or have direct access to the saved .ark file use **savegame importing** - ***Currently only works for ASE, not ASA***
+* You can give **OCR** a try, which has its [own page here](https://github.com/cadon/ARKStatsExtractor/wiki/OCR)
 
-All methods except savegame importing require correct server multipliers to be setup and correct.
-
-## Savegame Importing
-_Can only be used if you play single-player or have direct access to the .ark save file._
-
-Configure the location of your savegames in Settings **Import Savegame** tab.<br/>
-If necessary, force a save in-game with the command `saveworld` or `cheat saveworld`.<br/>
-Activate the import using the **File->Import from Savegame** menu entry.
+All methods except export gun mod and savegame importing require correct server multipliers to be setup and correct.
 
 ## Ark Exports
 _Steam and Epic only._
@@ -27,3 +21,10 @@ Ark can create an export file that ASB can read, even if you play on a server.
 * Import the export using the **File->Import exported Creatures**
 
 You can import the last exported folder by clicking on `Import last exported`. There's also the possibility to auto-import exported creatures if you enable the according setting.
+
+## Savegame Importing
+_Can only be used if you play single-player or have direct access to the .ark save file._
+
+Configure the location of your savegames in Settings **Import Savegame** tab.<br/>
+If necessary, force a save in-game with the command `saveworld` or `cheat saveworld`.<br/>
+Activate the import using the **File->Import from Savegame** menu entry.
