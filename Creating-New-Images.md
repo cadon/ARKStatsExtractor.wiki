@@ -5,8 +5,19 @@ Instructions are shown for the ingame portion and using GIMP to process the outp
 ## Overview
 
 In ARK:
+#### ASA
+ 1) Setup ARK with the mod [GreenWorld](https://www.curseforge.com/ark-survival-ascended/mods/greenworld)
+ 1) Console commands: `LeaveMeAlone | Fly | gamma 2 | r.ShadowQuality 0 | r.EyeAdaptationQuality 0 | r.bloomquality 0`
+ 1) Spawn creature
+ 1) Position creature, disable ally-looking
+ 1) Position yourself (remembering final image will be square)
+ 1) Enable global pause to stop all movement with `slomo 0` (don't touch the mouse in the next steps since it will change the view)
+ 1) Set all regions to white, then capture screenshot
+ 1) Set all regions to their key colors, then capture screenshot
+
+#### ASE
  1) Setup ARK with Filmmaker's mod bluescreen, or similar simple background
- 1) LeaveMeAlone, Fly  (spectator mode does not work for this)
+ 1) Console commands: `LeaveMeAlone | Fly`  (spectator mode does not work for this)
  1) Set to night, cancel weather
  1) Disable creature movement
  1) Spawn creature
@@ -35,7 +46,35 @@ Testing:
 ## Detailed Process
 
 ### In ARK
+#### ASA
+ 1) You'll need a plain-color background to aid background removal later on. The green mod map [GreenWorld](https://www.curseforge.com/ark-survival-ascended/mods/greenworld) is useful for that.
+ 1) God mode or creative mode, not spectator mode  (which does not allow interacting with a target):\
+`LeaveMeAlone | Fly | Ghost` or `GCM | Fly | Ghost`
+ 1) Disable blooming, shadow casting and auto exposure / eye adaptation; gamma 2 might be useful:\
+`gamma 2 | r.ShadowQuality 0 | r.EyeAdaptationQuality 0 | r.bloomquality 0`
+ 1) Disable creature movement:\
+`PlayersOnly`
+ 1) Spawn your creature like:\
+`spawndino "Blueprint'/Game/PrimalEarth/Dinos/Dodo/Dodo_Character_BP.Dodo_Character_BP'" 500 0 0 120`
+ 1) Tame the creature for easier positioning by looking at the creature and using `forcetame`
+ 1) Position the creature by riding it to a good spot and/or using whistle commands (looking at creature and press `T` for Follow, press `U` for Stop All)
+ 1) Disable `Ally looking` if the creature should not look at you. Go to the creature, hold the `E` key - `Behaviour` - `Disable ally looking`.
+ 1) To get a good posture you may want to use slowmotion with `slomo 0.1` before setting it to `slomo 0`. Use `slomo 1` for the default speed.
+ 1) Position yourself, remembering final image will be square, and ensuring you are still targeting the creature. To help that the color commands will be applied to the creature, i.e. that you look at the correct spot of the creature, the blink admin rifle can help: spawn it in with `cheat giveitem "Blueprint'/Game/Extinction/Weapon_AdminBlinkRifle/PrimalItem_WeaponAdminBlinkRifle.PrimalItem_WeaponAdminBlinkRifle'" 1 0 0`, right click until it get's yellow/green for the inspect mode, then make sure you see the creature infos.
+ 1) Use slomo to stop all movement (caution, you still can look around which must not be done in between taking the two images). `SetGlobalPause true` doesn't seem to work anymore in ASA:\
+`slomo 0`
+ 1) Set all regions to white:\
+`SetTargetDinoColor 0 18 | SetTargetDinoColor 1 18 | SetTargetDinoColor 2 18 | SetTargetDinoColor 3 18 | SetTargetDinoColor 4 18 | SetTargetDinoColor 5 18`
+ 1) Capture the first screenshot, used for blending. Ensure you capture the entire screen.
+ 1) Set all regions to their key colors (yes, it's mixed up on purpose to match ASB):\
+`SetTargetDinoColor 0 1 | SetTargetDinoColor 1 3 | SetTargetDinoColor 2 2 | SetTargetDinoColor 3 5 | SetTargetDinoColor 4 4 | SetTargetDinoColor 5 6 `
+ 1) Capture the second screenshot, used for region masking. Ensure you capture the entire screen.
+ 1) Turn off global pause:\
+`slomo 1`
+ 1) Make room for the next creature:\
+`destroyMyTarget`
 
+#### ASE
  1) You'll need a plain-color background to aid background removal later on. It may be possible to use a clear patch of sky, but the [Ark Filmmakers Kit](https://steamcommunity.com/sharedfiles/filedetails/?id=645735492) makes the process easier:\
 `gfi filmmaker`
  1) God mode or creative mode, not spectator mode  (which does not allow interacting with a target):\
@@ -79,7 +118,8 @@ The remaining steps can be done with the tool [ColorRegionMaskCreator](https://g
  1) Save the cropped images
     1) Show only the white blend layer and File->Export to `<Species>.png`
     1) Show only the mask layer then File-Export to `<Species>_m.png`
- 1) Move these files to the `in` folder of the Color Region Mask Creator and run it
+ 1) Move these files to the `in` folder of the Color Region Mask Creator and run it, the following setting usually work fine:\
+`ColorRegionMaskCreator -noregions -autostart -openoutfolder 0 -GreenScreenFactorGLargerThanRB 2 -GreenScreenMinGreen 50 -GreenScreenBorderFactorGLargerThanRB 1.5 -CropBackground true -ExpandBackgroundToSize true -maxWidth 256 -maxHeight 256`
 
 #### Continue with GIMP
  1) Create a selection for the background (using a combination of the Fuzzy Selection Tool and the lasso).
