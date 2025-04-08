@@ -132,3 +132,20 @@ The remaining steps can be done with the tool [ColorRegionMaskCreator](https://g
  1) Image->Scale Image to 256x256.
  1) Show only the white blend layer and File->Export to `<Species>.png`
  1) Show only the mask layer then File-Export to `<Species>_m.png`
+
+## File names
+The simplest or base file name for a species image is the species name with the `.png` file extension, e.g. `Rex.png`.
+The color region mask file, if available, is the exact same file name with the suffix `_m`, e.g. `Rex_m.png`.
+
+There are several optional suffixes for more precise categorization to specify the game (ASE or ASA), the sex and the pattern index. These suffixes must be added in this order.
+
+* game suffix: `_ASE` or `_ASA`
+* sex: `_sf` for female or `_sm` for male
+* pattern index: `_i`, where `i` is an integer >= 0, e.g. `_0`
+
+The more specific a file name, the more priority it has when selecting a file. For example if there is a file `Rex.png` and `Rex_ASA.png` and the image for a Rex in ASE should be displayed, the file `Rex.png` is taken, for ASA the file `Rex_ASA.png` is used. If there is also a file `Rex_sm_ASE.png` this will be only used for a male Rex in ASE. A female Rex in ASE will use `Rex.png` in this case.
+
+Combining all suffixes could look like `Cat_ASA_sm_2.png` indicating the image for a male Cat in ASA with region pattern 2.
+The file `Cat_ASA_2_sm.png` has the wrong order of the suffixes (sex needs to be before pattern) and won't be used by any creature.
+
+The mask file must have the same file name with `_m` at the end. The mask file `Rex_m.png` will not be used for the base file `Rex_ASE.png`, the latter will only use the mask file `Rex_ASE_m.png`.
