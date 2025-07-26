@@ -137,10 +137,9 @@ Drag & drop all files of creatures with the following properties, all of the sam
 * a tamed creature with at least one level in all possible stats
 * a creature with imprinting (probably an imprinting value of at least 10 % should result in good results) to determine which stats are effected by imprinting in what extend
 
-The result will be copied to the clipboard and can be pasted in the custom created mod values file.
-
 During the automatic determination of the stat values there might be some expected errors of stats. If the error is about failing to determine the values of stats like domestic levels of torpidity or base values of water or fortitude, that just means the species probably doesn't use these stats; these errors can be ignored. Errors about stats the species uses, like probably HP or stamina hint at a real issue.
 
+The result can be copied to the clipboard using the menu entry `Copy raw species stat values to clipboard` and can be pasted in the custom created mod values file. The stats not used need to be replaced with `null` manually, since ASB cannot determine if a stat is used or not. Usually the stats Water (index 5), Temperature (index 6), Fortitude (index 10) and Crafting Speed (index 11) are not used by species, but that may vary.
 
 #### Manual calculation
 * Start a singleplayer game with the mod enabled, with the option `Singleplayer` disabled, and all the stat-multipliers set to 1.
