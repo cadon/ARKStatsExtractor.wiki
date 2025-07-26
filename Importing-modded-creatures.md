@@ -281,7 +281,7 @@ Should look something like this
 ```
 
 
-just to explain what those stats are (dont copy this as it wont work, use what ASB output, this is just an exaplanation)
+just to explain what those stats are (dont copy this as it wont work, use what ASB output, this is just an explanation)
 ```json
 "fullStatsRaw": [  
         B    Iw   Id    Ta   Tm
@@ -322,7 +322,7 @@ just to explain what those stats are (dont copy this as it wont work, use what A
         null  Crafting, i DONT see, = 0
       ],  
 ```
-Those ``= 1`` and ``= 0`` at the end of each line is important, keep note of them. From top to bottom, we'll copy them. Start at line 1: 1. Line 2: 11. Line 3: 111. Line 4: 1111. Line 5: 11111. Line 6: 111110, etc etc until we have every line. End result should look like ``11111001100``, when we put into our calculator in the binary to decimal conversion, gives us **1996**. That is the value we'll replace ``"displayedStats": 927`` with `"displayedStats": 927` inside `938805-DiscoveryWorld.json`
+Those ``= 1`` and ``= 0`` at the end of each line is important, keep note of them. From top to bottom, we'll copy them. Start at line 1: 1. Line 2: 11. Line 3: 111. Line 4: 1111. Line 5: 11111. Line 6: 111110, etc etc until we have every line. End result should look like ``11111001100``, when we put into our calculator in the binary to decimal conversion, gives us **1996**. That is the value we'll replace ``"displayedStats": 927`` with `"displayedStats": 1996` inside `938805-DiscoveryWorld.json`
 
 
 42. Congratulations, you've now finished making custom mod files. To load them and test it, open ASB, click on Settings and click on Mod Values Manager. Search for your new mod file (in this case called Discovery World) and double click it. That's all folks. 
