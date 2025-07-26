@@ -123,7 +123,26 @@ Keep in mind, these values are all again affected by the global stat-multipliers
 The easiest way is to ask the creator of the mod if they can post the data. If you have access to the devkit-files, the data is usually in the files `DinoCharacterStatusComponent_BP_[Creature]` where `[Creature]` is specifying the species (it's not always called exactly like in the game). Some numbers for taming (e.g. needed affinity) are located usually in a file called `[Creature]_Character_BP`.
 
 ### How to find the values ingame
-If you don't get the values from the mod-dev or the dev-kit, you can find them ingame. This needs some time and calculations.
+If you don't get the values from the mod-dev or the dev-kit, you can find them ingame. There are two options: using the ASB export gun mod (recommended) or manual calculations (needs probably more time).
+
+#### Export gun
+This method needs the ASB Export Gun mod installed and the Multiplier Testing enabled in Ark Smart Breeding (Settings - General - Dev tools), the tab is the right most tab in ASB.
+
+Using the export gun in Ark to export the creatures listed below, then drag & drop all these files in the `Multiplier Testing` on the panel labeled `Drop exportGun files to determine species values`.
+
+Drag & drop all files of creatures with the following properties, all of the same species:
+* wild level 1 creature for base values
+* wild creature with at least one level in all possible stats
+* two tamed creature with no applied levels and different TE (TE difference should be large to avoid rounding errors, at least 10 %points difference should be good) and different wild levels in HP (for TBHM)
+* a tamed creature with at least one level in all possible stats
+* a creature with imprinting (probably an imprinting value of at least 10 % should result in good results) to determine which stats are effected by imprinting in what extend
+
+The result will be copied to the clipboard and can be pasted in the custom created mod values file.
+
+During the automatic determination of the stat values there might be some expected errors of stats. If the error is about failing to determine the values of stats like domestic levels of torpidity or base values of water or fortitude, that just means the species probably doesn't use these stats; these errors can be ignored. Errors about stats the species uses, like probably HP or stamina hint at a real issue.
+
+
+#### Manual calculation
 * Start a singleplayer game with the mod enabled, with the option `Singleplayer` disabled, and all the stat-multipliers set to 1.
 * Repeat for all species:
   * spawn in a level 1 creature, knock it out and note the `base`-values of all stats (e.g. 200)
@@ -132,4 +151,4 @@ If you don't get the values from the mod-dev or the dev-kit, you can find them i
   * take an untamed creature, note all stat-values (after knocking it out), hit it until the taming-effectiveness (TE) gets very low (e.g. < 5 %), then tame it (command `dotame` while looking at it, do not use forcetame, this will give it 100 % TE), compare the stat-values to the pre-tame ones and note each difference which is the `tamingAdd`-value. This needs some approximation in some cases since you cannot get the TE to exactly 0 % and the remaining TE can add some amount of value if the stat of this species has a TameAffinity value != 0.
   * take an untamed creature, note all stat-values as V1 (after knocking it out), forcetame it and note the stat-values again as V2. The `tamingAffinity`-value now equals `(V2 / (V1 + tamingAdd)) - 1`.
 
-Some vanilla species have an additional multiplier for the health once tamed, this makes things more complicated, but probably few mods use this extra multiplier. See the complete [stat-calculation formulas](https://ark.gamepedia.com/Creature_Stats_Calculation) for more infos.
+Some vanilla species have an additional multiplier for the health once tamed, this makes things more complicated, but probably few mods use this extra multiplier. See the complete [stat-calculation formulas](https://ark.wiki.gg/Creature_Stats_Calculation) for more infos.
