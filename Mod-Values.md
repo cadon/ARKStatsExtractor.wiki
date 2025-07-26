@@ -10,7 +10,7 @@ First you need a manifest file, this is like an index with a list of all custom 
 
 See this example for the needed format of the manifest file:
 
-```
+```json
 {
 	"format": "1.14-flyerspeed",
 	"files": {
@@ -33,7 +33,7 @@ This file contains the actual info about the species in the mod. It needs to be 
 
 See this example for a modfile:
 
-```
+```json
 {
 	"version": "1",
 	"format": "1.14-flyerspeed",
@@ -126,6 +126,8 @@ The easiest way is to ask the creator of the mod if they can post the data. If y
 If you don't get the values from the mod-dev or the dev-kit, you can find them ingame. There are two options: using the ASB export gun mod (recommended) or manual calculations (needs probably more time).
 
 #### Export gun
+There's also a [[longer and detailed walkthrough|Importing modded creatures]] for this option.
+
 This method needs the ASB Export Gun mod installed and the Multiplier Testing enabled in Ark Smart Breeding (Settings - General - Dev tools), the tab is the right most tab in ASB.
 
 Using the export gun in Ark to export the creatures listed below, then drag & drop all these files in the `Multiplier Testing` on the panel labeled `Drop exportGun files to determine species values`.
