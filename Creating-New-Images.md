@@ -4,6 +4,8 @@ Instructions are shown for the ingame portion and using GIMP to process the outp
 
 ## Overview
 
+[Video tutorial of the process by Shen P-ARK](https://www.youtube.com/watch?v=oZTGQ4A11uA)
+
 In ARK:
 #### ASA
  1) Setup ARK with the mod [GreenWorld](https://www.curseforge.com/ark-survival-ascended/mods/greenworld)
