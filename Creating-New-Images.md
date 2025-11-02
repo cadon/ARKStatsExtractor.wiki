@@ -141,7 +141,7 @@ The color region mask file, if available, is the exact same file name with the s
 
 There are several optional suffixes for more precise categorization to specify the game (ASE or ASA), the sex and the pattern index. These suffixes must be added in this order.
 
-* game or mod suffix: `_ASE` or `_ASA` or `_<modid>` with Steam Workshop ID or Curseforge Project ID
+* game or mod suffix: `_ASE` or `_ASA` or `_modid`, where `modid` is a integer Steam Workshop ID or Curseforge Project ID
 * sex: `_sf` for female or `_sm` for male
 * pattern index: `_i`, where `i` is an integer > 0, e.g. `_1`
 
