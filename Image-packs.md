@@ -16,13 +16,13 @@ For packs with a remote source only the "url" parameter is needed. For local pac
     "folderName": "needs to be unique"
   },
   {
-    "url": "..."
+    "...": "..."
   }
 ]
 ```
 
 # Image pack manifest file
-Each image pack needs a manifest file directly in the images folder named `_manifest.json` that contains all the images in that pack. It contains one object "files" that has key values for each available file. If the pack is local, the value can be empty. For packs with a source the value contains a hash of the file to make sure it's up to date. For reference see the [official images pack](https://github.com/arkutils/species-images).
+If an image pack is only local, this is not needed. Each image pack with remote update capability needs a manifest file directly in the images folder named `_manifest.json` that contains all the images in that pack. It contains one object "files" that has key values for each available file and a value with the file hash values. For reference see the [official images pack](https://github.com/arkutils/species-images).
 
 ### Manifest file for packs with a source
 ```json
@@ -38,16 +38,6 @@ Each image pack needs a manifest file directly in the images folder named `_mani
     },
     "Argentavis_ASA.png": { "hash": "md5:278dae53344253b5552c695b93daec9a:98245" },
     "Argentavis_ASA_m.png": { "hash": "md5:278dae21b53633be572cc9cb9cdaec9a:68744" }
-  }
-}
-```
-
-### Manifest file for local packs without a source
-```json
-{
-  "files": {
-    "Argentavis_ASA.png": {},
-    "Argentavis_ASA_m.png": {}
   }
 }
 ```
