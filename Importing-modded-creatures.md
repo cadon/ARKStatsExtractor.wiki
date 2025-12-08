@@ -12,52 +12,22 @@ This guide is long, very well explained and assumes the following from you:
 
 1. Inside the ASB installation folder, go inside the `json` folder
 2. Go into the `values` folder
-3. If you don't have one already, create a file called \_manifestCustom.json inside this folder(it is important to keep the underscore\_)
-4. Inside this new file, we'll paste the following:
-
-```json
-   { 
-  "format": "1.14-flyerspeed",  
-  "files": {  
-    "938805-DiscoveryWorld.json": {  
-      "version": "1",  
-      "format": "1.14-flyerspeed",  
-      "mod": { "id": "938805", "tag": "DiscoveryWorld", "title": "Discovery World" }  
-    }  
-  }  
-}
-```
-
 
 Keep in mind this is just an example, please use the proper guides if you are using different formats
 
-
 In this example, we're using the mod Discovery World by By TheRealHypernatrema.
-
 
 in the page we can see the Project ID and the Game version.
 
 <img width="370" height="399" alt="brave_LWtMNCVVzU" src="https://github.com/user-attachments/assets/7d4afb8e-692e-48ef-aa3d-994a9cf9079f" />
 
-
-
-The "files": should be named ID-Name.json. If i had a mod called ErwinWares with mod id 111112 and my version is 82.888.1 it, would be 
-```json
-"files": {  
-    "111112-ErwinWares.json": { 
-    "version": "82.888.1",  
-      "format": "1.14-flyerspeed",  
-      "mod": { "id": "111112", "tag": "ErwinWares", "title": "Erwin Wares" }  
-      ... more below
-```
-
-5. Now we are going to create a file with the same name you provided in "files", using the same example as before, we'll be making a file called `938805-DiscoveryWorld.json`, inside the same folder we have the manifestCustom.json
-6. Inside this newly created `938805-DiscoveryWorld.json` we are going to paste the following
+3. Now we are going to create a values file. It should be named Id-Tag.json. When creating a file for a mod called `Desmodus Discovery World` with tag `DiscoveryWorld`, mod id `938805`, version `1` and curse forge page name "discovery-world", we'll be making a file called `938805-DiscoveryWorld.json`, in the values folder.
+4. Inside this newly created `938805-DiscoveryWorld.json` we are going to paste the following
 ```json
 {  
   "version": "1",  
-  "format": "1.14-flyerspeed",  
-  "mod": { "id": "938805", "tag": "DiscoveryWorld", "title": "Desmodus Discovery World" },  
+  "format": "1.16-mod-remap",  
+  "mod": { "id": "938805", "tag": "DiscoveryWorld", "title": "Desmodus Discovery World", "cfPage": "discovery-world", "author": "TheRealHypernatrema" },  
   "species": [  
     {  
       "name": "Desmodus",  
@@ -127,14 +97,6 @@ The "files": should be named ID-Name.json. If i had a mod called ErwinWares with
 }
 ```
 
-
-   Please be sure to edit the following properties inside the json that we previously added
-```json
-"version": "put_the_version_here",
-"mod": { "id": "put_the_project_id_here_from_curse_forge", "tag": "name_of_the_mod_without_spaces", "title": "normal_name_of_the_mod" }
-```
-
-
 Now we will need the following:
 - Commands to spawn the dino you want
 - A few cryopods
@@ -144,7 +106,7 @@ Now we will need the following:
 To enable local files on the export gun, that this is done by holding R, clicking on Cloud and removing the token you may have, that will dump dinos into local files. The files are usually located in ``C:\Program Files (x86)\Steam\steamapps\common\ARK Survival Ascended\ShooterGame\Saved\DinoExports\ASB``, be sure to check ASB -> settings -> import exported and check the ASB export gun folder, thats where the files will be generated.
 
 
-7. Using a spawn command, spawn the dino you want with a random level and shoot it with the Export Gun
+5. Using a spawn command, spawn the dino you want with a random level and shoot it with the Export Gun
 
 In my case, i exported a file called ``Desmodus_299366304-371196305.json`` in `C:\Program Files (x86)\Steam\steamapps\common\ARK Survival Ascended\ShooterGame\Saved\DinoExports\ASB`
 
@@ -185,7 +147,7 @@ SpeciesName: "Desmodus"
 With those 2, we'll go to the next step
 
 
-8. Open the `938805-DiscoveryWorld.json` that we created previously and change the name and blueprintPath. It should look like this now. Remove \_C from the ending of the blueprint
+6. Open the `938805-DiscoveryWorld.json` that we created previously and change the name and blueprintPath. It should look like this now. Remove \_C from the ending of the blueprint
 ```json
    {  
   "version": "1",  
@@ -200,10 +162,10 @@ With those 2, we'll go to the next step
 ```
 
 
-9. Go into the game, and put yourself in admin mode. For server, you need to run `enablecheats \<password\>` before proceeding. For singleplayer, make sure you ***UNTICK*** the singleplayerSettings option in the menu (there's an option literally called that) as it affects stats wildly.
+7. Go into the game, and put yourself in admin mode. For server, you need to run `enablecheats \<password\>` before proceeding. For singleplayer, make sure you ***UNTICK*** the singleplayerSettings option in the menu (there's an option literally called that) as it affects stats wildly.
 
 
-10. Although not recommended since it'll add complexity, it is best to have the game with no changes in gameusersettings.ini or game.ini changing dino stats or multipliers and default 1x values in the settings menu. This can be done by importing your gameusersettings.ini and game.ini in ASB -> settings -> multipliers -> import local settings
+8. Although not recommended since it'll add complexity, it is best to have the game with no changes in gameusersettings.ini or game.ini changing dino stats or multipliers and default 1x values in the settings menu. This can be done by importing your gameusersettings.ini and game.ini in ASB -> settings -> multipliers -> import local settings
 
 ### It is recommended to get away from your base and tames for the next steps to prevent accidents, both from using commands that destroy anything you're looking at and the danger of spawning wild dinos near your base.
 
