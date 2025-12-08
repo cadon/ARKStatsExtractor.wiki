@@ -1,7 +1,6 @@
 This page contains values files for mods that are not supported and will not be updated regularly, but still may be useful.
 
-To use one of these files you need to download it to your ASB's `json/values` directory (select *Settings* -> *Open json data folder* in ASB to open the `json` folder, then open the `values` folder in it) and add an entry for it into your own custom `_manifestCustom.json`. Instructions for adding to the custom manifest are below.
-
+To use one of these files you need to download it to your ASB's `json/values` directory (select *Settings* -> *Open json data folder* in ASB to open the `json` folder, then open the `values` folder in it).
 
 ### Generated Files
 *These files may not be up-to-date with the mods as they are only updated manually.*
@@ -29,40 +28,3 @@ To use one of these files you need to download it to your ASB's `json/values` di
 | Mod ID | Name | File | Date | State |
 | ------ | ---- | ---- | ---- | ----- |
 | 1083349027 | Naj's Speedy Flyers<br/>(with ini defaults included -thanks to Jilreign) | [NSFU-SpeedyFlyersUpdate.json](https://pastebin.com/raw/XBq7TbzE) | 2020-12-09 | Reported good |
-
-## Instructions
-
-For ASB to recognise any of these custom values files you download they must be added to a file `_manifestCustom.json` (also within the `json/values` directory).
-
-An example empty `_manifestCustom.json` file would look like:
-
-```json
-{
-    "format": "1.14-flyerspeed",
-    "files": {
-    }
-}
-```
-
-To add downloaded values files to the manifest you need to copy the `version`, `format` and `mod` sections from the head of the mod file to the manifest's `files` section.
-
-As an example, to add the Caballus values file you would take the header fields from `1679826889-Cavallus.json` and add them into the manifest's `files` section with the filename as key, so the complete file looks like:
-
-```json
-{
-    "format": "1.14-flyerspeed",
-    "files": {
-        "1679826889-Cavallus.json": {
-	     "version": "327.19.1620885431",
-	     "format": "1.14-flyerspeed",
-            "mod": {
-                "id": "1679826889",
-                "tag": "Cavallus",
-                "title": "Caballus Custom Map - The Equestrian Land"
-            }
-        }
-    }
-}
-```
-
-Please ensure your file contains valid JSON using a tool such as https://jsononline.net/json-validator or https://jsonlint.com/.
