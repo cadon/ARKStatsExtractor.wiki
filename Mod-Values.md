@@ -2,34 +2,10 @@ To use ASB with mods, you can select them in a list in the mod manager (Menu `Se
 
 For mods that are not listed there, you can create the needed file manually. This page describes how to do that.
 
-## Create the additional-values file
-The files use the [json-format](https://www.json.org/), there are [editors](https://jsoneditoronline.org/) that can help with the creation.
+## Create the values file
+The values file is in the [json-format](https://www.json.org/), there are [editors](https://jsoneditoronline.org/) that can help with the creation.
 
-### Manifest file
-First you need a manifest file, this is like an index with a list of all custom mod files. The file needs to be in the folder `json/values`-folder of ASB (to open the json folder goto the menu `Settings`-`Open json data folder…`) and the files's name needs to be `_manifestCustom.json`.
-
-See this example for the needed format of the manifest file:
-
-```json
-{
-	"format": "1.14-flyerspeed",
-	"files": {
-		"myCustomValuesFile.json": {
-			"version": "1",
-			"format": "1.14-flyerspeed",
-			"mod": { "id": "my custom mod id", "tag": "myModTag", "title": "This is my custom Mod value file" }
-		},
-		"myOtherCustomValuesFile.json": {
-			"version": "1.2.3",
-			"format": "1.14-flyerspeed",
-			"mod": { "id": "customModId2", "tag": "MyCustomMod", "title": "Second Mod by me" }
-		}
-	}
-}
-```
-
-### Mod value file
-This file contains the actual info about the species in the mod. It needs to be named like stated in the manifest file. The id has to be unique and equal to the id stated in the manifest file.
+The file contains the info about the species in the mod. The id has to be unique. The file needs to be in the folder `json/values`-folder of ASB (to open the json folder goto the menu `Settings`-`Open json data folder…`).
 
 See this example for a modfile:
 
