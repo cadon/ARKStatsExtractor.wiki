@@ -189,7 +189,7 @@ With those 2, we'll go to the next step
 
 18. Run the command `cheat SpawnDino "/DinosaurDiscovery/Dino/Desmo/Desmodus_Character_BP_ASA.Desmodus_Character_BP_ASA_C" 0 0 0 150`
 19. Look at the dino and run ``cheat dotame``
-20. Look at the dino and run the command `cheat AddExperienceToTarget 1000 0 0`
+20. Look at the dino and run the command `cheat AddExperienceToTarget 1000 0 0 0`
 21. If on a server, wait a few seconds until you can level up the dino, then level up **EXACTLY ONCE** in every stat it has. 
 22. Cryopod the dino
 
