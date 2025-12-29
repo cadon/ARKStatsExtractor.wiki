@@ -24,12 +24,19 @@ in the page we can see the Project ID and the Game version.
 3. Now we are going to create a values file. It should be named Id-Tag.json. When creating a file for a mod called `Desmodus Discovery World` with tag `DiscoveryWorld`, mod id `938805`, version `1` and curse forge page name "discovery-world", we'll be making a file called `938805-DiscoveryWorld.json`, in the values folder.
 4. Inside this newly created `938805-DiscoveryWorld.json` we are going to paste the following
 ```json
-{  
-  "version": "1",  
-  "format": "1.16-mod-remap",  
-  "mod": { "id": "938805", "tag": "DiscoveryWorld", "title": "Desmodus Discovery World", "cfPage": "discovery-world", "author": "TheRealHypernatrema" },  
-  "species": [  
-    {  
+{
+  "version": "1",
+  "format": "1.16-mod-remap",
+  "mod": {
+    "id": "938805",
+    "tag": "DiscoveryWorld",
+    "title": "Desmodus Discovery World",
+    "cfPage": "discovery-world",
+    "author": "TheRealHypernatrema",
+    "ASA": true
+  },
+  "species": [
+    {
       "name": "Desmodus",  
       "blueprintPath": "/Game/Mods//DinosaurDiscovery/Dino/Desmo/Desmodus_Character_BP_ASA.Desmodus_Character_BP_ASA",  
       "fullStatsRaw": [  
@@ -96,6 +103,8 @@ in the page we can see the Project ID and the Game version.
   ]  
 }
 ```
+
+If the mod is for ASA, make sure to have the parameter `mod.ASA: true`. If the file is for ASE, this can be ommited (or set to false).
 
 Now we will need the following:
 - Commands to spawn the dino you want
