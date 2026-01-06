@@ -15,7 +15,7 @@ For packs with a remote source only the "url" parameter is needed. For local pac
     "creator": ""
   },
   {
-    "...": "..."
+    "name": "localImagePackFolder"
   }
 ]
 ```
