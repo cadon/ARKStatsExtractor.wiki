@@ -142,8 +142,9 @@ The color region mask file, if available, is the exact same file name with the s
 There are several optional suffixes for more precise categorization to specify the game (ASE or ASA), the sex and the pattern index. These suffixes must be added in this order.
 
 * game or mod suffix: `_ASE` or `_ASA` or `_modid`, where `modid` is a integer Steam Workshop ID or Curseforge Project ID
-* sex: `_sf` for female or `_sm` for male
-* pattern index: `_i`, where `i` is an integer > 0, e.g. `_1`
+* sex: `_sf` for female only or `_sm` for male only
+* pattern index: `_pi`, where `i` is an integer > 0, e.g. `_p1`
+* variant: `_vi`, where `i` is an integer > 0, e.g. `_v1`, this can be used for different poses
 
 The more specific a file name, the more priority it has when selecting a file. For example if there is a file `Rex.png` and `Rex_ASA.png` and the image for a Rex in ASE should be displayed, the file `Rex.png` is taken, for ASA the file `Rex_ASA.png` is used. If there is also a file `Rex_sm_ASE.png` this will be only used for a male Rex in ASE. A female Rex in ASE will use `Rex.png` in this case.
 
