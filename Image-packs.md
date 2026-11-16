@@ -3,7 +3,11 @@ Image packs contain images used to display creatures with set region colors.
 # Image packs definition
 To use image packs, they need to be defined in a file in the json folder in ASB. There is one official image pack file named `imagePacks.json` which will be overwritten on updates. To define custom image packs, the file needs to match the pattern `imagePacks*.json`, where `*` are any valid characters, e.g. `imagePacks_custom.json`.
 
-For packs with a remote source only the "url" parameter is needed. For local packs, the url should be ommitted and the "name" property needs to be set (this will also be used as folder name), the other parameters are optional.
+For packs with a remote source only the `url` parameter is needed. For local packs, the url should be ommitted and the "name" property needs to be set (this will also be used as folder name), the other parameters are optional.
+
+## Folder Name
+* If the `url` parameter is given, the folder name is the md5 hash of that url. For remote packs this will be handled automatically.
+* If the `name` parameter is given and no `url` parameter (i.e. local packs), the folder name is the `name` where spaces (` `) are replaced by underscored (`_`) and the name is the first 32 characters of `name` if that string is longer. E.g. the folder of the images for a local image pack with `"name": "my very cool image pack to test locally"` will be `my_very_cool_image_pack_to_test_`.
 
 ### File structure
 ```json
